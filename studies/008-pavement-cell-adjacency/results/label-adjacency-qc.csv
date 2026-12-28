@@ -1,0 +1,3 @@
+leaf,frame,height_px,width_px,nonbackground_ids,pixel_face_edges,deposited_edges,shared_edges,pixel_only,deposited_only
+2823_PA,T00,1182,866,472,1175,1177,1175,0,2
+2823_PA,T11,2187,1902,1845,4578,4586,4577,1,9

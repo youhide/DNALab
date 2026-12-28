@@ -25,6 +25,7 @@ Research notebooks for understanding how living systems protect, regulate and re
 | [005 — Replicated count models](studies/005-replicated-count-model/) | Plant + mouse | Which interactions withstand a count model and BH correction? | 20 libraries in separate fits; sensitivity analysis |
 | [006 — Cross-species evidence map](studies/006-cross-species-evidence/) | Plant + mouse + human | Which marker directions agree, and which differ? | Orthology mapping, evidence matrix, labeled toy simulation |
 | [007 — Tissue topology](studies/007-tissue-topology/) | Two plants + three animals | How much do local neighbour distributions agree? | 5,217 published cell counts; abstract graph illustration |
+| [008 — Arabidopsis pavement-cell adjacency](studies/008-pavement-cell-adjacency/) | *Arabidopsis thaliana* | Is the shared polygon pattern universal? | 14 deposited adjacency graphs; two direct image checks |
 
 ## Purpose
 

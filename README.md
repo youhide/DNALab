@@ -24,6 +24,7 @@ Research notebooks for understanding how living systems protect, regulate and re
 | [004 — Trp53 response in mouse HSPCs](studies/004-mouse-trp53-hspc/) | *Mus musculus* | How variable is the response across animal-derived RNA libraries? | 12 libraries; 13,753 retained genes |
 | [005 — Replicated count models](studies/005-replicated-count-model/) | Plant + mouse | Which interactions withstand a count model and BH correction? | 20 libraries in separate fits; sensitivity analysis |
 | [006 — Cross-species evidence map](studies/006-cross-species-evidence/) | Plant + mouse + human | Which marker directions agree, and which differ? | Orthology mapping, evidence matrix, labeled toy simulation |
+| [007 — Tissue topology](studies/007-tissue-topology/) | Two plants + three animals | How much do local neighbour distributions agree? | 5,217 published cell counts; abstract graph illustration |
 
 ## Purpose
 

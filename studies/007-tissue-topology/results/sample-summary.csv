@@ -1,0 +1,6 @@
+sample,kingdom,tissue,n_cells,mean_degree,degree_sd,degree_6_pct
+Drosophila,animal,larval wing disc,2172,5.9309392,0.85603719,45.718232
+Xenopus,animal,tadpole tail epidermis,1051,5.9391056,0.96666748,42.911513
+Hydra,animal,outer epidermis,602,5.9717608,0.86316263,46.179402
+Anagallis,plant,shoot meristem,392,5.9438776,0.84630847,47.959184
+Cucumber,plant,epidermis,1000,5.996,0.82703325,47.4

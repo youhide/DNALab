@@ -1,0 +1,25 @@
+source,variant,subset,set,genes,pairs,delta_z,ci_low,ci_high,sign_flip_p,leave_one_out_min,leave_one_out_max,q
+HCV liver PRE to end of treatment,primary,all_pairs,ECM organization,296,9,0.09008930431,-0.7670341967,0.9472128053,0.8046875,-0.09565101582,0.3646782781,0.81640625
+HCV liver PRE to end of treatment,primary,all_pairs,Hepatocyte-associated,6,9,0.3800516799,-0.5410716695,1.301175029,0.38671875,0.1904887701,0.6286275852,0.81640625
+HCV liver PRE to end of treatment,primary,all_pairs,Duct-associated,4,9,0.07442214172,-0.6945180079,0.8433622914,0.81640625,-0.09065310533,0.305768101,0.81640625
+HCV liver PRE to end of treatment,rank_transform,all_pairs,ECM organization,296,9,0.08930022326,-0.7688167595,0.947417206,0.8125,-0.1133149305,0.3688615233,0.8125
+HCV liver PRE to end of treatment,rank_transform,all_pairs,Hepatocyte-associated,6,9,0.4023850153,-0.5167866956,1.321556726,0.34765625,0.1912196032,0.6634149499,0.8125
+HCV liver PRE to end of treatment,rank_transform,all_pairs,Duct-associated,4,9,0.09365858116,-0.6758518401,0.8631690024,0.79296875,-0.09365858116,0.3043903888,0.8125
+Nonviral fibrosis baseline to year one,primary,all_pairs,ECM organization,296,19,-0.03998575896,,,,-0.0734810517,-0.01273240479,
+Nonviral fibrosis baseline to year one,primary,deposited_improved,ECM organization,296,7,-0.09618602327,,,,-0.1533683986,-0.06772493261,
+Nonviral fibrosis baseline to year one,primary,deposited_not_improved,ECM organization,296,12,-0.007202271437,,,,-0.05903243342,0.04037444334,
+Nonviral fibrosis baseline to year one,primary,all_pairs,Hepatocyte-associated,6,19,0.001210703505,,,,-0.04765807948,0.1059038158,
+Nonviral fibrosis baseline to year one,primary,deposited_improved,Hepatocyte-associated,6,7,-0.07153193262,,,,-0.173559992,0.2304236315,
+Nonviral fibrosis baseline to year one,primary,deposited_not_improved,Hepatocyte-associated,6,12,0.04364390791,,,,-0.03246562747,0.1140731267,
+Nonviral fibrosis baseline to year one,primary,all_pairs,Duct-associated,4,19,0.260891291,,,,0.2165367841,0.3168253968,
+Nonviral fibrosis baseline to year one,primary,deposited_improved,Duct-associated,4,7,0.2284699618,,,,0.1248273581,0.3617350837,
+Nonviral fibrosis baseline to year one,primary,deposited_not_improved,Duct-associated,4,12,0.2798037331,,,,0.2089429438,0.3730515827,
+Nonviral fibrosis baseline to year one,median_ratio,all_pairs,ECM organization,296,19,0.07695616902,,,,0.05169339191,0.09691543264,
+Nonviral fibrosis baseline to year one,median_ratio,deposited_improved,ECM organization,296,7,0.06779127694,,,,0.03006165022,0.1038367116,
+Nonviral fibrosis baseline to year one,median_ratio,deposited_not_improved,ECM organization,296,12,0.08230235606,,,,0.04144928325,0.1154489863,
+Nonviral fibrosis baseline to year one,median_ratio,all_pairs,Hepatocyte-associated,6,19,0.1609861957,,,,0.09870669391,0.2404813193,
+Nonviral fibrosis baseline to year one,median_ratio,deposited_improved,Hepatocyte-associated,6,7,0.1649257509,,,,0.05891240683,0.3923293624,
+Nonviral fibrosis baseline to year one,median_ratio,deposited_not_improved,Hepatocyte-associated,6,12,0.1586881219,,,,0.05656729401,0.2885621356,
+Nonviral fibrosis baseline to year one,median_ratio,all_pairs,Duct-associated,4,19,0.3378404642,,,,0.2958414406,0.3919445282,
+Nonviral fibrosis baseline to year one,median_ratio,deposited_improved,Duct-associated,4,7,0.3312649479,,,,0.2041719575,0.4851705614,
+Nonviral fibrosis baseline to year one,median_ratio,deposited_not_improved,Duct-associated,4,12,0.3416761821,,,,0.2764604948,0.4305588065,

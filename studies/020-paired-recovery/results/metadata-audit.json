@@ -1,0 +1,9 @@
+{
+  "paired_subjects": 19,
+  "post_label_improved": 7,
+  "post_label_not_improved": 12,
+  "drugA_coded_pairs": 9,
+  "placebo_coded_pairs": 10,
+  "series_summary_improved": 10,
+  "series_summary_not_improved": 9
+}

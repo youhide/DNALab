@@ -1,0 +1,18 @@
+{
+  "gse70779.gz": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE70nnn/GSE70779/matrix/GSE70779_series_matrix.txt.gz",
+    "sha256": "125f9e50978f140d39b106875738b60091a96299e22700fa40570a3b293c1ab4"
+  },
+  "gse175448-metadata.gz": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE175nnn/GSE175448/matrix/GSE175448_series_matrix.txt.gz",
+    "sha256": "ae7a9c2faeedab2abd13a82f83f202c26aa1a0377dbf053dee4b8aef33d5f14c"
+  },
+  "gse175448-counts.gz": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE175nnn/GSE175448/suppl/GSE175448_Centaur_rawReadCount.txt.gz",
+    "sha256": "fb30046ca38b1368e34fff0cac24f546ee03b9ee98795362658b0b452f9a3105"
+  },
+  "hugene20st.tar.gz": {
+    "url": "https://bioconductor.org/packages/3.24/data/annotation/src/contrib/hugene20sttranscriptcluster.db_8.8.0.tar.gz",
+    "sha256": "5fbf7bf308402f13ca3fac929a658def74b791798ade39acd61930f5ce87d201"
+  }
+}

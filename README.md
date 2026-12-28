@@ -26,6 +26,7 @@ Research notebooks for understanding how living systems protect, regulate and re
 | [006 — Cross-species evidence map](studies/006-cross-species-evidence/) | Plant + mouse + human | Which marker directions agree, and which differ? | Orthology mapping, evidence matrix, labeled toy simulation |
 | [007 — Tissue topology](studies/007-tissue-topology/) | Two plants + three animals | How much do local neighbour distributions agree? | 5,217 published cell counts; abstract graph illustration |
 | [008 — Arabidopsis pavement-cell adjacency](studies/008-pavement-cell-adjacency/) | *Arabidopsis thaliana* | Is the shared polygon pattern universal? | 14 deposited adjacency graphs; two direct image checks |
+| [009 — Animal epithelial adjacency](studies/009-animal-epithelial-adjacency/) | *Drosophila melanogaster* | Are inferred contact histograms robust to digital definitions? | 31 real segmented images; contact and border sensitivity |
 
 ## Purpose
 

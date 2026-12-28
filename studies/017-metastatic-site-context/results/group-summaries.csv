@@ -1,0 +1,49 @@
+scaling,panel,genes,group,samples,mean,sd,median
+pooled,Pancreatic acinar-associated,6,Normal pancreas,46,0.9052388305,0.9653578846,1.25322177
+pooled,Pancreatic acinar-associated,6,Primary PDAC,145,0.1536845044,0.9193505492,-0.1286575701
+pooled,Pancreatic acinar-associated,6,Normal liver,27,-0.8099407232,0.04929703206,-0.8037111156
+pooled,Pancreatic acinar-associated,6,Liver metastasis,25,-0.7864504745,0.125511753,-0.8245381542
+pooled,Pancreatic acinar-associated,6,Normal lung,19,-0.8152744296,0.2569713904,-0.8690277734
+pooled,Pancreatic acinar-associated,6,Lung metastasis,8,-0.8631704734,0.04825105938,-0.875541041
+pooled,Hepatocyte-associated,6,Normal pancreas,46,-0.1413473494,0.2537223784,-0.1719858928
+pooled,Hepatocyte-associated,6,Primary PDAC,145,-0.3259354371,0.2737747501,-0.3170971883
+pooled,Hepatocyte-associated,6,Normal liver,27,1.82007481,0.5097467302,1.942915683
+pooled,Hepatocyte-associated,6,Liver metastasis,25,0.8221427441,0.828343593,0.7293677574
+pooled,Hepatocyte-associated,6,Normal lung,19,-0.6349522209,0.2617230329,-0.7044856315
+pooled,Hepatocyte-associated,6,Lung metastasis,8,-0.4836099775,0.3150324024,-0.4226427022
+pooled,Pulmonary epithelial-associated,4,Normal pancreas,46,-0.2318555478,0.1751332091,-0.2620399377
+pooled,Pulmonary epithelial-associated,4,Primary PDAC,145,-0.3413791078,0.1583763885,-0.3599879523
+pooled,Pulmonary epithelial-associated,4,Normal liver,27,-0.2909644773,0.1132460094,-0.2874010751
+pooled,Pulmonary epithelial-associated,4,Liver metastasis,25,-0.2454451146,0.2744705373,-0.33074378
+pooled,Pulmonary epithelial-associated,4,Normal lung,19,2.817433395,0.6449876328,2.760813347
+pooled,Pulmonary epithelial-associated,4,Lung metastasis,8,2.57828251,0.9816556349,2.397501953
+pooled,Duct-associated,4,Normal pancreas,46,-0.3783474035,0.7621958433,-0.2183619196
+pooled,Duct-associated,4,Primary PDAC,145,0.3650691269,0.6819023944,0.547401765
+pooled,Duct-associated,4,Normal liver,27,-1.372233501,0.4824899128,-1.518425996
+pooled,Duct-associated,4,Liver metastasis,25,0.298765528,0.5454106887,0.2788779737
+pooled,Duct-associated,4,Normal lung,19,-0.4501335772,0.5581349252,-0.5111421954
+pooled,Duct-associated,4,Lung metastasis,8,0.3253326826,0.4029196782,0.2959349312
+equal_group,Pancreatic acinar-associated,6,Normal pancreas,46,1.439874262,1.091815498,1.831386075
+equal_group,Pancreatic acinar-associated,6,Primary PDAC,145,0.589085326,1.03884917,0.2684437579
+equal_group,Pancreatic acinar-associated,6,Normal liver,27,-0.4964219023,0.05638324589,-0.4900007787
+equal_group,Pancreatic acinar-associated,6,Liver metastasis,25,-0.4706335828,0.1415462832,-0.5130864434
+equal_group,Pancreatic acinar-associated,6,Normal lung,19,-0.5041261831,0.2891614312,-0.5646339393
+equal_group,Pancreatic acinar-associated,6,Lung metastasis,8,-0.5577779201,0.05529526745,-0.572082803
+equal_group,Hepatocyte-associated,6,Normal pancreas,46,-0.2659887401,0.2226782864,-0.2863696387
+equal_group,Hepatocyte-associated,6,Primary PDAC,145,-0.4281123379,0.2417172724,-0.4197078612
+equal_group,Hepatocyte-associated,6,Normal liver,27,1.410782284,0.4393233077,1.514126103
+equal_group,Hepatocyte-associated,6,Liver metastasis,25,0.554954489,0.7152703573,0.4674425987
+equal_group,Hepatocyte-associated,6,Normal lung,19,-0.7036391947,0.2301542551,-0.7606879496
+equal_group,Hepatocyte-associated,6,Lung metastasis,8,-0.5679965006,0.2755773743,-0.5134889833
+equal_group,Pulmonary epithelial-associated,4,Normal pancreas,46,-0.6172981069,0.116568951,-0.6377600453
+equal_group,Pulmonary epithelial-associated,4,Primary PDAC,145,-0.6885286189,0.1070505465,-0.7025270261
+equal_group,Pulmonary epithelial-associated,4,Normal liver,27,-0.6557803615,0.07545970607,-0.6536734418
+equal_group,Pulmonary epithelial-associated,4,Liver metastasis,25,-0.626598652,0.1777289764,-0.682613684
+equal_group,Pulmonary epithelial-associated,4,Normal lung,19,1.375652478,0.4209350845,1.348748291
+equal_group,Pulmonary epithelial-associated,4,Lung metastasis,8,1.212553261,0.6439039768,1.086208528
+equal_group,Duct-associated,4,Normal pancreas,46,-0.1921935081,0.7545105249,-0.03244455575
+equal_group,Duct-associated,4,Primary PDAC,145,0.5594743942,0.6805184499,0.7630753608
+equal_group,Duct-associated,4,Normal liver,27,-1.159706957,0.4820662049,-1.310253426
+equal_group,Duct-associated,4,Liver metastasis,25,0.5016470373,0.5440154877,0.4795859244
+equal_group,Duct-associated,4,Normal lung,19,-0.2335144825,0.550628567,-0.3060418981
+equal_group,Duct-associated,4,Lung metastasis,8,0.5242935164,0.3898021588,0.511161227

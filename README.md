@@ -34,6 +34,7 @@ Research notebooks for understanding how living systems protect, regulate and re
 | [014 — Host liver fibrosis expression](studies/014-hcv-host-fibrosis/) | Human liver | Do bulk cirrhotic expression differences agree with anatomical compartment differences? | 60 bulk samples; 9 independent subjects across 72 repeated captures; aggregate only |
 | [015 — Paired pancreatic tissue expression](studies/015-pdac-paired/) | Human pancreas | Are host marker-panel differences consistent across paired tumor/non-tumor cohorts? | 45 primary pairs, 36 archived external pairs; QC sensitivity |
 | [016 — Shared host tissue signals](studies/016-shared-tissue-signals/) | Human liver + pancreas | Do curated expression sets agree across contexts and normalization choices? | Reactome release 99; seven fixed contrasts; independent stage RNA-seq counterexample |
+| [017 — Metastatic-site expression context](studies/017-metastatic-site-context/) | Human PDAC + local organ reference tissue | How does reference-organ choice alter bulk expression contrasts? | 270 archival tissue samples; unpaired descriptive context audit |
 
 **Research note:** [Boundary-dependent sign reversal in cellular contact-network degree correlations](notes/boundary-degree-context/) · preliminary synthesis of studies 011–013, for review.
 

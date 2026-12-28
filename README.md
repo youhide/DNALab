@@ -27,6 +27,7 @@ Research notebooks for understanding how living systems protect, regulate and re
 | [007 — Tissue topology](studies/007-tissue-topology/) | Two plants + three animals | How much do local neighbour distributions agree? | 5,217 published cell counts; abstract graph illustration |
 | [008 — Arabidopsis pavement-cell adjacency](studies/008-pavement-cell-adjacency/) | *Arabidopsis thaliana* | Is the shared polygon pattern universal? | 14 deposited adjacency graphs; two direct image checks |
 | [009 — Animal epithelial adjacency](studies/009-animal-epithelial-adjacency/) | *Drosophila melanogaster* | Are inferred contact histograms robust to digital definitions? | 31 real segmented images; contact and border sensitivity |
+| [010 — Degree-preserving graph baseline](studies/010-degree-preserving-baseline/) | Plant + animal networks | Does local triangle closure exceed a nonspatial degree-only reference? | 38 primary graphs; 1,408 computational draws including sensitivity |
 
 ## Purpose
 

@@ -22,6 +22,8 @@ Research notebooks for understanding how living systems protect, regulate and re
 | [002 — TP53 and the human cell-line response](studies/002-human-tp53/) | Human cancer cell lines | Do matched TP53-null / WT cell lines differ in their transcriptional response? | 13 deposited arrays; 19,200 collapsed genes |
 | [003 — Time-matched plant controls](studies/003-arabidopsis-matched-mock/) | *Arabidopsis thaliana* | Does the early response persist with time-matched controls? | 48 RNA-seq samples; 20,756 retained genes |
 | [004 — Trp53 response in mouse HSPCs](studies/004-mouse-trp53-hspc/) | *Mus musculus* | How variable is the response across animal-derived RNA libraries? | 12 libraries; 13,753 retained genes |
+| [005 — Replicated count models](studies/005-replicated-count-model/) | Plant + mouse | Which interactions withstand a count model and BH correction? | 20 libraries in separate fits; sensitivity analysis |
+| [006 — Cross-species evidence map](studies/006-cross-species-evidence/) | Plant + mouse + human | Which marker directions agree, and which differ? | Orthology mapping, evidence matrix, labeled toy simulation |
 
 ## Purpose
 
@@ -41,7 +43,7 @@ python studies/001-arabidopsis-sog1/analyze.py
 (cd studies/001-arabidopsis-sog1 && python -m unittest -v)
 ```
 
-The study verifies downloaded inputs against exact checksums. Original public counts stay in a local cache, not in this repository. Small aggregate results and vector graphics accompany each study. All figures are generated from the stated sources; simulations, if added, are labeled as such.
+The study verifies downloaded inputs against exact checksums. Original public counts stay in a local cache, not in this repository. Small aggregate results and vector graphics accompany each study. All figures are generated from the stated sources; the illustrative simulation in study 006 is explicitly labeled. Study 005 additionally uses `requirements-model.txt`.
 
 ## Research boundaries
 

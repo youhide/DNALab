@@ -1,0 +1,82 @@
+{
+  "mouse_primary": {
+    "fit_genes": 13753,
+    "valid_p": 13745,
+    "valid_bh": 11081,
+    "bh_05": 73,
+    "design_columns": [
+      "Intercept",
+      "genotype[T.mutant]",
+      "condition[T.treated]",
+      "genotype[T.mutant]:condition[T.treated]"
+    ],
+    "contrast": [
+      0.0,
+      0.0,
+      0.0,
+      -1.0
+    ],
+    "threshold": 5,
+    "min_libraries": 3
+  },
+  "mouse_strict": {
+    "fit_genes": 11057,
+    "valid_p": 11051,
+    "valid_bh": 11051,
+    "bh_05": 100,
+    "design_columns": [
+      "Intercept",
+      "genotype[T.mutant]",
+      "condition[T.treated]",
+      "genotype[T.mutant]:condition[T.treated]"
+    ],
+    "contrast": [
+      0.0,
+      0.0,
+      0.0,
+      -1.0
+    ],
+    "threshold": 10,
+    "min_libraries": 3
+  },
+  "plant_primary": {
+    "fit_genes": 19821,
+    "valid_p": 19821,
+    "valid_bh": 19436,
+    "bh_05": 768,
+    "design_columns": [
+      "Intercept",
+      "genotype[T.mutant]",
+      "condition[T.treated]",
+      "genotype[T.mutant]:condition[T.treated]"
+    ],
+    "contrast": [
+      0.0,
+      0.0,
+      0.0,
+      -1.0
+    ],
+    "threshold": 10,
+    "min_libraries": 2
+  },
+  "plant_strict": {
+    "fit_genes": 18578,
+    "valid_p": 18578,
+    "valid_bh": 18578,
+    "bh_05": 776,
+    "design_columns": [
+      "Intercept",
+      "genotype[T.mutant]",
+      "condition[T.treated]",
+      "genotype[T.mutant]:condition[T.treated]"
+    ],
+    "contrast": [
+      0.0,
+      0.0,
+      0.0,
+      -1.0
+    ],
+    "threshold": 20,
+    "min_libraries": 2
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "1026": {
+    "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/gene/id/1026/orthologs",
+    "sha256": "6e62f09c12baf1a224fbb1a7c799bda948f90c8b129a1b3b9a89fd2de048665e",
+    "mapping": [
+      {
+        "tax_id": "10090",
+        "symbol": "Cdkn1a",
+        "gene_id": "12575"
+      },
+      {
+        "tax_id": "9606",
+        "symbol": "CDKN1A",
+        "gene_id": "1026"
+      }
+    ]
+  },
+  "4193": {
+    "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/gene/id/4193/orthologs",
+    "sha256": "9c5cdc76f47a6f41e8c7c623df7281492079d2ef5b1838efda64c21a86b84571",
+    "mapping": [
+      {
+        "tax_id": "10090",
+        "symbol": "Mdm2",
+        "gene_id": "17246"
+      },
+      {
+        "tax_id": "9606",
+        "symbol": "MDM2",
+        "gene_id": "4193"
+      }
+    ]
+  },
+  "5347": {
+    "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/gene/id/5347/orthologs",
+    "sha256": "df49948a0f0c1ff74e00ed033d9536d8e9d3f89310df3eb5e1eff90681ec39ac",
+    "mapping": [
+      {
+        "tax_id": "10090",
+        "symbol": "Plk1",
+        "gene_id": "18817"
+      },
+      {
+        "tax_id": "9606",
+        "symbol": "PLK1",
+        "gene_id": "5347"
+      }
+    ]
+  },
+  "5888": {
+    "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/gene/id/5888/orthologs",
+    "sha256": "16ef2cfe91911c7861702116a6d71893f9e80a88eec84c53fb27efc684adda8c",
+    "mapping": [
+      {
+        "tax_id": "10090",
+        "symbol": "Rad51",
+        "gene_id": "19361"
+      },
+      {
+        "tax_id": "9606",
+        "symbol": "RAD51",
+        "gene_id": "5888"
+      }
+    ]
+  },
+  "672": {
+    "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/gene/id/672/orthologs",
+    "sha256": "f53aaa36b1b0bd05dd8e2c0237cb7dae686433fca5df2fe7516541ac8f168d75",
+    "mapping": [
+      {
+        "tax_id": "10090",
+        "symbol": "Brca1",
+        "gene_id": "12189"
+      },
+      {
+        "tax_id": "9606",
+        "symbol": "BRCA1",
+        "gene_id": "672"
+      }
+    ]
+  },
+  "9212": {
+    "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/gene/id/9212/orthologs",
+    "sha256": "2cf5f287988d4615c4e9210ab1efaa0314e037e005a661e2998ed2733334064e",
+    "mapping": [
+      {
+        "tax_id": "10090",
+        "symbol": "Aurkb",
+        "gene_id": "20877"
+      },
+      {
+        "tax_id": "9606",
+        "symbol": "AURKB",
+        "gene_id": "9212"
+      }
+    ]
+  }
+}

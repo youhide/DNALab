@@ -1,0 +1,31 @@
+marker,dataset,direction_WT_minus_mutant,evidence
+CDKN1A,human HCT116,positive,descriptive only
+CDKN1A,human RKO,positive,descriptive only
+CDKN1A,human SW48,positive,descriptive only
+CDKN1A,mouse,positive,not significant or not tested
+CDKN1A,plant 90m,not available,not analyzed for this correspondence
+MDM2,human HCT116,positive,descriptive only
+MDM2,human RKO,positive,descriptive only
+MDM2,human SW48,positive,descriptive only
+MDM2,mouse,positive,BH q<0.05
+MDM2,plant 90m,not available,not analyzed for this correspondence
+PLK1,human HCT116,negative,descriptive only
+PLK1,human RKO,negative,descriptive only
+PLK1,human SW48,negative,descriptive only
+PLK1,mouse,negative,not significant or not tested
+PLK1,plant 90m,not available,not analyzed for this correspondence
+AURKB,human HCT116,negative,descriptive only
+AURKB,human RKO,negative,descriptive only
+AURKB,human SW48,negative,descriptive only
+AURKB,mouse,negative,not significant or not tested
+AURKB,plant 90m,not available,not analyzed for this correspondence
+RAD51,human HCT116,negative,descriptive only
+RAD51,human RKO,negative,descriptive only
+RAD51,human SW48,negative,descriptive only
+RAD51,mouse,negative,not significant or not tested
+RAD51,plant 90m,positive,BH q<0.05
+BRCA1,human HCT116,negative,descriptive only
+BRCA1,human RKO,positive,descriptive only
+BRCA1,human SW48,positive,descriptive only
+BRCA1,mouse,negative,not significant or not tested
+BRCA1,plant 90m,positive,BH q<0.05

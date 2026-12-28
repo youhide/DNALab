@@ -6,7 +6,7 @@
 
 Research notebooks for understanding how living systems protect, regulate and renew themselves.
 
-[Studies](#study-index) · [Reproduce a study](#reproduce) · [Research boundaries](#research-boundaries)
+[Studies](#study-index) · [Findings ledger](FINDINGS.md) · [Reproduce a study](#reproduce) · [Research boundaries](#research-boundaries)
 
 </div>
 
@@ -28,10 +28,11 @@ Research notebooks for understanding how living systems protect, regulate and re
 | [008 — Arabidopsis pavement-cell adjacency](studies/008-pavement-cell-adjacency/) | *Arabidopsis thaliana* | Is the shared polygon pattern universal? | 14 deposited adjacency graphs; two direct image checks |
 | [009 — Animal epithelial adjacency](studies/009-animal-epithelial-adjacency/) | *Drosophila melanogaster* | Are inferred contact histograms robust to digital definitions? | 31 real segmented images; contact and border sensitivity |
 | [010 — Degree-preserving graph baseline](studies/010-degree-preserving-baseline/) | Plant + animal networks | Does local triangle closure exceed a nonspatial degree-only reference? | 38 primary graphs; 1,408 computational draws including sensitivity |
+| [011 — Degree-context audit](studies/011-degree-context-audit/) | Plant + animal networks | Can restricting degree change apparent neighbour correlation on the same edges? | 38 primary graphs; 238 repeated analysis settings; exact covariance audit |
 
 ## Purpose
 
-DNALab is an independent computational research workspace, not a medical or wet-lab service. It is organized around small, testable questions across plants, animals, humans and other organisms. Each study has an explicit question, a frozen data reference, code, figures, measured results and limitations. Data processing and interpretation are kept separate from hypotheses.
+DNALab is an independent computational research workspace, not a medical or wet-lab service. It is organized around small, testable questions across plants, animals, humans and other organisms. Each study has an explicit question, a frozen data reference, code, figures, measured results and limitations. Data processing and interpretation are kept separate from hypotheses. The [findings ledger](FINDINGS.md) records evidence tiers, negative results, corrections and validation questions.
 
 The initial theme is the DNA damage response: how conserved biological processes are regulated in different organisms. Future studies may examine other cellular mechanisms. A negative or ambiguous result is a valid result, and a new analysis of published data is not an independent biological replication.
 

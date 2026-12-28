@@ -1,0 +1,5 @@
+evaluation_set,graphs,mean_full,mean_induced,median_difference,positive_differences,sign_flips
+illustrative,1,-0.2107431575,0.05438800804,0.2651311655,1,1
+other_larval,14,-0.1980875741,0.04556416472,0.2372269352,14,13
+plant,7,-0.2027998719,0.08912952582,0.2748309901,7,6
+prepupal,16,-0.2042087855,0.09975350617,0.3026041674,16,16

@@ -39,3 +39,7 @@ Doubling the proposal count and using one additional excluded boundary layer for
 This comparison gives a concrete data-driven example of the distinction introduced in 007: knowing the local node degrees does not determine how triangles and other graph motifs are arranged. It is unsurprising that contact graphs of spatially packed objects contain far more triangles than unrestricted random edge pairings. Geometry-preserving and boundary-preserving references, together with true specimen-level replication, would be required to ask more specific questions about tissue organization.
 
 No conclusion about disease, DNA repair, therapeutic benefit, biological isolation or tissue transport follows from these graphs.
+
+### Follow-up correction to interpretation
+
+Study [011](../011-degree-context-audit/) holds the same retained edges fixed and shows that the positive induced-degree assortativity in this study can reverse when endpoint degree is defined using the original complete-neighbourhood graph. The 010 induced-graph calculations remain numerically correct for their stated graph definition. Do not interpret their sign as an estimate of the original biological neighbourhood correlation. This is a definition-dependent distinction rather than a correction to the observed triangle-closure values.

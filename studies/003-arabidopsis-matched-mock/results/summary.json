@@ -1,0 +1,14 @@
+{
+  "samples": 48,
+  "genes": 32833,
+  "retained_genes": 20756,
+  "positive_all_samples": 19557,
+  "library_range": [
+    6307391,
+    15298538
+  ],
+  "size_factor_range": [
+    0.554158249471745,
+    1.4105078350456757
+  ]
+}

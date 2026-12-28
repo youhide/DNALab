@@ -1,0 +1,15 @@
+{
+  "counts.csv": {
+    "url": "https://osdr.nasa.gov/geode-py/ws/studies/OSD-510/download?source=datamanager&file=GLDS-510_rna_seq_STAR_Unnormalized_Counts_GLbulkRNAseq.csv",
+    "sha256": "a71fcc9f296e9c49b1514a750be5730bb773d8a9c46ac90730ad5894bd14cdd2",
+    "published_md5": "832cde9f0c96552ba6ab7bde85d8ab86"
+  },
+  "metadata.txt.gz": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE112nnn/GSE112531/matrix/GSE112531_series_matrix.txt.gz",
+    "sha256": "e3733a300111a27253c11a2a2603dbc694aacd07df6d11f1ad5448afb842398a"
+  },
+  "nasa_checksums.tsv": {
+    "url": "https://osdr.nasa.gov/geode-py/ws/studies/OSD-510/download?source=datamanager&file=GLDS-510_rna_seq_processed_md5sum_GLbulkRNAseq.tsv",
+    "sha256": "51add8f48959ff65b98274242a0c2dc4cde822e247df0f6a647474d06a5d1156"
+  }
+}

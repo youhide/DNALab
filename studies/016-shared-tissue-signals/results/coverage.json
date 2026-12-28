@@ -1,0 +1,17 @@
+{
+  "ECM organization": {
+    "source_members": 321,
+    "common_members": 270,
+    "without_prior_markers": 264
+  },
+  "Innate immune system": {
+    "source_members": 1145,
+    "common_members": 818,
+    "without_prior_markers": 816
+  },
+  "Duct-associated marker proxy": {
+    "source_members": 4,
+    "common_members": 4,
+    "without_prior_markers": 4
+  }
+}

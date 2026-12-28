@@ -1,0 +1,18 @@
+{
+  "gse6764.gz": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE6nnn/GSE6764/matrix/GSE6764_series_matrix.txt.gz",
+    "sha256": "bec76369a916e7d36696a4e82bcc341f06fc57a97aa03f72c01e5247a090623e"
+  },
+  "gse276114-metadata.gz": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE276nnn/GSE276114/matrix/GSE276114_series_matrix.txt.gz",
+    "sha256": "a46c30283eb7afaf08c861cd85f0e20456f5f39edcd26a6f7cae700c975a8d77"
+  },
+  "gse276114-counts.gz": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE276nnn/GSE276114/suppl/GSE276114_raw.count.txt.gz",
+    "sha256": "0799e0daa5c399e1cea1c7395586df6a1f5b51646ce1574224720ffaa7023593"
+  },
+  "reactome.tsv": {
+    "url": "https://reactome.org/download/99/NCBI2Reactome_All_Levels.txt",
+    "sha256": "09ab89374eaf19f5998f23c3c5fa02fffb89c231390ea5926c2a8867d3d04278"
+  }
+}

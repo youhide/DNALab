@@ -33,6 +33,7 @@ Research notebooks for understanding how living systems protect, regulate and re
 | [013 — External empirical contact audit](studies/013-external-contact-audit/) | Mouse epidermis | Does the fixed same-edge correction transfer to another public tissue dataset? | Two regions of one mouse; 36 repeated settings; exact halo check |
 | [014 — Host liver fibrosis expression](studies/014-hcv-host-fibrosis/) | Human liver | Do bulk cirrhotic expression differences agree with anatomical compartment differences? | 60 bulk samples; 9 independent subjects across 72 repeated captures; aggregate only |
 | [015 — Paired pancreatic tissue expression](studies/015-pdac-paired/) | Human pancreas | Are host marker-panel differences consistent across paired tumor/non-tumor cohorts? | 45 primary pairs, 36 archived external pairs; QC sensitivity |
+| [016 — Shared host tissue signals](studies/016-shared-tissue-signals/) | Human liver + pancreas | Do curated expression sets agree across contexts and normalization choices? | Reactome release 99; seven fixed contrasts; independent stage RNA-seq counterexample |
 
 **Research note:** [Boundary-dependent sign reversal in cellular contact-network degree correlations](notes/boundary-degree-context/) · preliminary synthesis of studies 011–013, for review.
 

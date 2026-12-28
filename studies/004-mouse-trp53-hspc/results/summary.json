@@ -1,0 +1,18 @@
+{
+  "samples": 12,
+  "genes": 23366,
+  "retained_genes": 13753,
+  "genes_positive_all_samples": 14578,
+  "library_range": [
+    7390851,
+    25891075
+  ],
+  "descriptive_twofold_counts": {
+    "WT_response": 3479,
+    "KO_response": 1196
+  },
+  "pca_variance_percent": [
+    49.26957848922622,
+    12.125697375718914
+  ]
+}

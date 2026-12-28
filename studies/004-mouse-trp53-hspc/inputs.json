@@ -1,0 +1,10 @@
+{
+  "counts.tar": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE171nnn/GSE171691/suppl/GSE171691_RAW.tar",
+    "sha256": "5e569da181840bcf65084048ddb861d2208adfd1ebe37c8b4c5018ce0e6f7a21"
+  },
+  "metadata.txt.gz": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE171nnn/GSE171691/matrix/GSE171691_series_matrix.txt.gz",
+    "sha256": "e8a707ed3d236407ad777461b1e636219ebc7992f422956e4ef890b36aea8210"
+  }
+}

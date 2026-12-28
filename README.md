@@ -21,6 +21,7 @@ Research notebooks for understanding how living systems protect, regulate and re
 | [001 — SOG1 and the plant DNA damage response](studies/001-arabidopsis-sog1/) | *Arabidopsis thaliana* | Does the response differ in wild type and sog1-1 over time? | 36 RNA-seq samples; 21,038 retained genes |
 | [002 — TP53 and the human cell-line response](studies/002-human-tp53/) | Human cancer cell lines | Do matched TP53-null / WT cell lines differ in their transcriptional response? | 13 deposited arrays; 19,200 collapsed genes |
 | [003 — Time-matched plant controls](studies/003-arabidopsis-matched-mock/) | *Arabidopsis thaliana* | Does the early response persist with time-matched controls? | 48 RNA-seq samples; 20,756 retained genes |
+| [004 — Trp53 response in mouse HSPCs](studies/004-mouse-trp53-hspc/) | *Mus musculus* | How variable is the response across animal-derived RNA libraries? | 12 libraries; 13,753 retained genes |
 
 ## Purpose
 

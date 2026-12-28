@@ -1,0 +1,10 @@
+{
+  "W-R1-segmentation.npy": {
+    "url": "https://raw.githubusercontent.com/NoneqPhysLivingMatterLab/cell_interaction_gnn/019b9ca0d6a0754a1bc5171cf5473e9bb2ade55e/data/epidermis/paw/W-R1/segmentation.npy",
+    "sha256": "15946e42338526033f2fbdcbd3c809e0a78044813c0b7efc3fe8fe6d06165ea9"
+  },
+  "W-R2-segmentation.npy": {
+    "url": "https://raw.githubusercontent.com/NoneqPhysLivingMatterLab/cell_interaction_gnn/019b9ca0d6a0754a1bc5171cf5473e9bb2ade55e/data/epidermis/paw/W-R2/segmentation.npy",
+    "sha256": "56efd9bec817a46e0e62fdaa436b6f867528b732b1c21278b244ef1bb992af9e"
+  }
+}

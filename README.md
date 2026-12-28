@@ -30,6 +30,7 @@ Research notebooks for understanding how living systems protect, regulate and re
 | [010 — Degree-preserving graph baseline](studies/010-degree-preserving-baseline/) | Plant + animal networks | Does local triangle closure exceed a nonspatial degree-only reference? | 38 primary graphs; 1,408 computational draws including sensitivity |
 | [011 — Degree-context audit](studies/011-degree-context-audit/) | Plant + animal networks | Can restricting degree change apparent neighbour correlation on the same edges? | 38 primary graphs; 238 repeated analysis settings; exact covariance audit |
 | [012 — Synthetic planar crop controls](studies/012-planar-crop-control/) | Artificial planar graphs | Does crop shape affect degree correlation and can a halo preserve it? | 400 synthetic crops; exact estimator check; correction recipe |
+| [013 — External empirical contact audit](studies/013-external-contact-audit/) | Mouse epidermis | Does the fixed same-edge correction transfer to another public tissue dataset? | Two regions of one mouse; 36 repeated settings; exact halo check |
 
 ## Purpose
 

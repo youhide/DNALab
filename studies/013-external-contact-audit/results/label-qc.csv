@@ -1,0 +1,7 @@
+region,frame,label_ids,zero_fraction,direct_face_pairs,filled_face_pairs,excluded_labels,tiny_labels,fragmented_labels
+W-R1,0,386,0.09948487713,0,1075,75,0,0
+W-R1,7,367,0.09695652174,0,1020,73,0,0
+W-R1,14,387,0.09829395085,0,1072,85,0,2
+W-R2,0,378,0.09788279773,0,1058,70,0,0
+W-R2,7,329,0.09189508507,0,926,55,0,1
+W-R2,14,382,0.09723062382,0,1058,80,0,0

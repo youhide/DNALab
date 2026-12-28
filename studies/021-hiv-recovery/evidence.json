@@ -1,0 +1,33 @@
+{
+  "reviewed": "2026-12-28",
+  "who_2025": {
+    "source": "https://www.who.int/en/news-room/fact-sheets/detail/hiv-aids/",
+    "people_millions": 41.0,
+    "know_status_percent": 88,
+    "on_art_among_diagnosed_percent": 89,
+    "suppressed_among_on_art_percent": 95,
+    "reported_treated_millions": 32.1
+  },
+  "german_cohorts": {
+    "source": "https://doi.org/10.1007/s15010-026-02740-y",
+    "participants": 8927,
+    "complete_10_year_followup": 740,
+    "median_followup_years": 4.0,
+    "cd4_median": [
+      {"year": 0, "cells_per_ul": 257, "iqr": [124, 393]},
+      {"year": 1, "cells_per_ul": 444},
+      {"year": 5, "cells_per_ul": 591},
+      {"year": 10, "cells_per_ul": 630, "iqr": [474, 811]}
+    ],
+    "cd4_cd8_ratio": [{"year": 0, "median": 0.26, "iqr": [0.14, 0.43]}, {"year": 10, "median": 0.84, "iqr": [0.61, 1.11]}]
+  },
+  "ethiopian_cohort": {
+    "source": "https://doi.org/10.1371/journal.pone.0240880",
+    "participants": 227,
+    "median_followup_years": 12,
+    "cd4_median": [{"time": "baseline", "cells_per_ul": 138, "iqr": [70, 202]}, {"time": "end of observation", "cells_per_ul": 555, "iqr": [417, 830]}],
+    "cd4_500_percent_during_followup": 69.6,
+    "cd4_cd8_ratio_1_percent_during_followup": 12.3,
+    "cd4_cd8_ratio_median": [0.14, 0.70]
+  }
+}

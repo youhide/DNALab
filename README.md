@@ -38,6 +38,7 @@ Research notebooks for understanding how living systems protect, regulate and re
 | [018 — Observational muscle aging](studies/018-observational-aging/) | Human skeletal muscle; comparative longevity context | Are broad age-associated expression directions consistent across cohorts? | 53 healthy adult biopsies, 22 biceps and 62 surgical adult muscle samples; no primary association passes correction |
 | [019 — Disease regression evidence map](studies/019-regression-evidence-map/) | Human clinical evidence | What distinguishes molecular change, regression, remission, cure and functional recovery? | Official clinical guidance and attributed aggregate endpoints; not a treatment plan |
 | [020 — Paired recovery expression audit](studies/020-paired-recovery/) | Human liver | Are longitudinal host-expression changes consistent with tissue recovery measurements? | Nine immediate EOT pairs; 19 separate year-one archived pairs; explicit outcome metadata discrepancy |
+| [021 — HIV recovery evidence](studies/021-hiv-recovery/) | Human clinical and population evidence | Why is sustained suppression distinct from cure and immune recovery? | WHO cascade denominators; two published longitudinal immune cohorts; exceptional remission context |
 
 **Research note:** [Boundary-dependent sign reversal in cellular contact-network degree correlations](notes/boundary-degree-context/) · preliminary synthesis of studies 011–013, for review.
 

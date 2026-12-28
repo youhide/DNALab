@@ -1,0 +1,10 @@
+{
+  "expression.txt.gz": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE13nnn/GSE13886/matrix/GSE13886_series_matrix.txt.gz",
+    "sha256": "41f2a049f30a15cf7b5005ae2b22a2e749609113c60ee8c15216b443bb9b4029"
+  },
+  "annotation.txt.gz": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/platforms/GPL4nnn/GPL4133/annot/GPL4133.annot.gz",
+    "sha256": "0b82bf430eb95b985d0ca1043bb9ff98678d3ead613f74cb65ec5ae0416c3f85"
+  }
+}

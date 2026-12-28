@@ -1,0 +1,9 @@
+{
+  "arrays": 13,
+  "matrix_features": 45015,
+  "unambiguous_annotated_features": 32876,
+  "collapsed_entrez_genes": 19200,
+  "exact_wt_null_pairs": 3,
+  "biological_replicates_per_cell_line_status": 1,
+  "published_measurement": "normalized log2 irradiated/nonirradiated within each array"
+}

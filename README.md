@@ -1,1 +1,49 @@
+<div align="center">
+
 # DNALab
+
+**Open computational biology · reproducible experiments · public scientific data**
+
+Research notebooks for understanding how living systems protect, regulate and renew themselves.
+
+[Studies](#study-index) · [Reproduce a study](#reproduce) · [Research boundaries](#research-boundaries)
+
+</div>
+
+![Measured Arabidopsis DNA damage response](studies/001-arabidopsis-sog1/figures/marker-trajectories.svg)
+
+*Actual public RNA-seq counts, independently reanalyzed. The plot shows transcript responses, not DNA damage removal or clinical outcomes.*
+
+## Study index
+
+| Study | System | Question | Evidence |
+|:--|:--|:--|:--|
+| [001 — SOG1 and the plant DNA damage response](studies/001-arabidopsis-sog1/) | *Arabidopsis thaliana* | Does the response differ in wild type and sog1-1 over time? | 36 RNA-seq samples; 21,038 retained genes |
+
+## Purpose
+
+DNALab is an independent computational research workspace, not a medical or wet-lab service. It is organized around small, testable questions across plants, animals, humans and other organisms. Each study has an explicit question, a frozen data reference, code, figures, measured results and limitations. Data processing and interpretation are kept separate from hypotheses.
+
+The initial theme is the DNA damage response: how conserved biological processes are regulated in different organisms. Future studies may examine other cellular mechanisms. A negative or ambiguous result is a valid result, and a new analysis of published data is not an independent biological replication.
+
+## Reproduce
+
+Use Python 3.12 and the pinned scientific dependencies. Each study documents its own entry point and cache requirements.
+
+```sh
+python3 -m venv .venv
+. .venv/bin/activate
+pip install -r requirements.txt
+python studies/001-arabidopsis-sog1/analyze.py
+(cd studies/001-arabidopsis-sog1 && python -m unittest -v)
+```
+
+The study verifies downloaded inputs against exact checksums. Original public counts stay in a local cache, not in this repository. Small aggregate results and vector graphics accompany each study. All figures are generated from the stated sources; simulations, if added, are labeled as such.
+
+## Research boundaries
+
+- Public, non-identifying scientific data only; no patient-level or personal records.
+- Computational analyses and non-operational educational models; no wet-lab or human experiments.
+- No diagnostic, clinical, therapeutic or commercial claims.
+- Cite primary studies, preserve source provenance and distinguish evidence from interpretation.
+- Review scientific issues before extending the scope; reproducible code and critical corrections are welcome.

@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+.cache/
+*.pyc
+.mpl-cache/
+studies/*/results/contrast-log2.tsv
+studies/*/figures/*.png

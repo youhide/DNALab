@@ -1,0 +1,23 @@
+{
+  "samples": 36,
+  "genes": 32833,
+  "retained_genes": 21038,
+  "positive_all_samples": 19673,
+  "size_factor_range": [
+    0.48231267440878095,
+    1.603954285335582
+  ],
+  "library_range": [
+    5489678,
+    18516444
+  ],
+  "pca_variance_percent": [
+    24.564944819162815,
+    18.10575245352699
+  ],
+  "threshold": "abs(log2 effect) >= 1; not significance",
+  "versions": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3"
+  }
+}

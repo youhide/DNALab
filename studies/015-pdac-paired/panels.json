@@ -1,0 +1,6 @@
+{
+  "ECM structure": ["COL1A1", "COL1A2", "COL3A1", "FN1", "DCN", "LUM"],
+  "Immune-cell-associated": ["CD3D", "CD3E", "PTPRC", "LST1", "CD68", "HLA-DRA"],
+  "Duct-associated": ["KRT7", "KRT19", "EPCAM", "SOX9"],
+  "Acinar-associated": ["PRSS1", "CPA1", "CPB1", "PNLIP", "CEL", "CTRB1"]
+}

@@ -1,0 +1,17 @@
+gene,panel,pairs,delta_log2
+COL1A1,ECM structure,36,1.861980171
+COL3A1,ECM structure,36,3.227014022
+FN1,ECM structure,36,3.592076145
+DCN,ECM structure,36,1.42624098
+LUM,ECM structure,36,2.115436723
+CD3D,Immune-cell-associated,36,0.2741385846
+CD3E,Immune-cell-associated,36,0.1232973932
+PTPRC,Immune-cell-associated,36,1.696574382
+LST1,Immune-cell-associated,36,0.5961504311
+KRT7,Duct-associated,36,0.582221597
+KRT19,Duct-associated,36,1.673864493
+EPCAM,Duct-associated,36,0.8161992937
+SOX9,Duct-associated,36,1.119421314
+CPA1,Acinar-associated,36,-1.265668656
+CPB1,Acinar-associated,36,-0.4264355725
+CEL,Acinar-associated,36,-1.237408562

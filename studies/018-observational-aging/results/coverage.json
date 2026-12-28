@@ -1,0 +1,14 @@
+{
+  "ECM organization": {
+    "source_genes": 321,
+    "common_genes": 306
+  },
+  "Innate immune system": {
+    "source_genes": 1145,
+    "common_genes": 1000
+  },
+  "Respiratory electron transport": {
+    "source_genes": 159,
+    "common_genes": 135
+  }
+}

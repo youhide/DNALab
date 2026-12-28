@@ -1,0 +1,18 @@
+{
+  "gse38718.gz": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE38nnn/GSE38718/matrix/GSE38718_series_matrix.txt.gz",
+    "sha256": "ff158c13f06ae21c43b5af2af526067b036518d21d5795a7e812e49e47f30de6"
+  },
+  "gse5086.gz": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE5nnn/GSE5086/matrix/GSE5086_series_matrix.txt.gz",
+    "sha256": "2b2d82b8a3839e8516edc1b55bca87ee84093762741ee5ed215d7838f7c1f016"
+  },
+  "gse164471-counts.gz": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE164nnn/GSE164471/suppl/GSE164471_GESTALT_Muscle_ENSG_counts_annotated.csv.gz",
+    "sha256": "a4b67022a144210e6b862b65559237144aac377c1c4819c505c2104659fb77c3"
+  },
+  "gse164471-metadata.gz": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE164nnn/GSE164471/matrix/GSE164471_series_matrix.txt.gz",
+    "sha256": "f9a497a2a0c991bb72ce501b3793e24a5731b5bff60692cf1560919a14c38bfe"
+  }
+}

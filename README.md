@@ -35,6 +35,7 @@ Research notebooks for understanding how living systems protect, regulate and re
 | [015 — Paired pancreatic tissue expression](studies/015-pdac-paired/) | Human pancreas | Are host marker-panel differences consistent across paired tumor/non-tumor cohorts? | 45 primary pairs, 36 archived external pairs; QC sensitivity |
 | [016 — Shared host tissue signals](studies/016-shared-tissue-signals/) | Human liver + pancreas | Do curated expression sets agree across contexts and normalization choices? | Reactome release 99; seven fixed contrasts; independent stage RNA-seq counterexample |
 | [017 — Metastatic-site expression context](studies/017-metastatic-site-context/) | Human PDAC + local organ reference tissue | How does reference-organ choice alter bulk expression contrasts? | 270 archival tissue samples; unpaired descriptive context audit |
+| [018 — Observational muscle aging](studies/018-observational-aging/) | Human skeletal muscle; comparative longevity context | Are broad age-associated expression directions consistent across cohorts? | 53 healthy adult biopsies, 22 biceps and 62 surgical adult muscle samples; no primary association passes correction |
 
 **Research note:** [Boundary-dependent sign reversal in cellular contact-network degree correlations](notes/boundary-degree-context/) · preliminary synthesis of studies 011–013, for review.
 

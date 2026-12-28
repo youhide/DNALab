@@ -32,6 +32,8 @@ Research notebooks for understanding how living systems protect, regulate and re
 | [012 — Synthetic planar crop controls](studies/012-planar-crop-control/) | Artificial planar graphs | Does crop shape affect degree correlation and can a halo preserve it? | 400 synthetic crops; exact estimator check; correction recipe |
 | [013 — External empirical contact audit](studies/013-external-contact-audit/) | Mouse epidermis | Does the fixed same-edge correction transfer to another public tissue dataset? | Two regions of one mouse; 36 repeated settings; exact halo check |
 
+**Research note:** [Boundary-dependent sign reversal in cellular contact-network degree correlations](notes/boundary-degree-context/) · preliminary synthesis of studies 011–013, for review.
+
 ## Purpose
 
 DNALab is an independent computational research workspace, not a medical or wet-lab service. It is organized around small, testable questions across plants, animals, humans and other organisms. Each study has an explicit question, a frozen data reference, code, figures, measured results and limitations. Data processing and interpretation are kept separate from hypotheses. The [findings ledger](FINDINGS.md) records evidence tiers, negative results, corrections and validation questions.

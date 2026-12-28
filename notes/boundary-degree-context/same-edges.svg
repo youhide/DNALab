@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 400" role="img" aria-labelledby="title desc">
+<title id="title">Illustrative edge sample, two degree contexts</title><desc id="desc">Four nodes form the same three edges in each panel. Two additional grey neighbours on each end are included only in the original-context degree.</desc>
+<rect width="980" height="400" rx="18" fill="#F5F8FB"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#152B42">
+<text x="32" y="38" font-size="24" font-weight="bold">Same edge sample · different endpoint degrees</text>
+<text x="32" y="65" font-size="15" fill="#50677E">Artificial four-node ROI with three measured internal edges — not a biological image</text>
+<rect x="25" y="86" width="450" height="278" rx="13" fill="white" stroke="#C7D4DE"/>
+<rect x="505" y="86" width="450" height="278" rx="13" fill="white" stroke="#C7D4DE"/>
+<text x="45" y="117" font-weight="bold" font-size="18">Original graph / one-hop halo</text>
+<text x="525" y="117" font-weight="bold" font-size="18">Induced region only</text>
+<g fill="none" stroke="#889BAA" stroke-width="2" stroke-dasharray="5 5">
+<rect x="91" y="161" width="318" height="125" rx="13"/><rect x="571" y="161" width="318" height="125" rx="13"/>
+</g>
+<g stroke="#A7B5C3" stroke-width="3">
+<path d="M116 220L68 153 M116 220L69 299 M384 220L432 153 M384 220L431 299"/>
+</g>
+<g fill="#D4DEE6" stroke="#A7B5C3" stroke-width="2">
+<circle cx="68" cy="153" r="13"/><circle cx="69" cy="299" r="13"/><circle cx="432" cy="153" r="13"/><circle cx="431" cy="299" r="13"/>
+</g>
+<g stroke="#137C7B" stroke-width="6" stroke-linecap="round"><path d="M116 220H384 M596 220H864"/></g>
+<g fill="#137C7B" stroke="white" stroke-width="2">
+<circle cx="116" cy="220" r="23"/><circle cx="205" cy="220" r="23"/><circle cx="295" cy="220" r="23"/><circle cx="384" cy="220" r="23"/>
+<circle cx="596" cy="220" r="23"/><circle cx="685" cy="220" r="23"/><circle cx="775" cy="220" r="23"/><circle cx="864" cy="220" r="23"/>
+</g>
+<g fill="white" text-anchor="middle" font-weight="bold" font-size="17">
+<text x="116" y="226">3</text><text x="205" y="226">2</text><text x="295" y="226">2</text><text x="384" y="226">3</text>
+<text x="596" y="226">1</text><text x="685" y="226">2</text><text x="775" y="226">2</text><text x="864" y="226">1</text>
+</g>
+<g text-anchor="middle" fill="#52697C" font-size="15">
+<text x="250" y="271">ROI edge pairs: (3,2), (2,2), (2,3)</text>
+<text x="730" y="271">ROI edge pairs: (1,2), (2,2), (2,1)</text>
+</g>
+<text x="45" y="340" font-size="14" fill="#50677E">Grey neighbours count toward degree, not edge sample.</text>
+<text x="525" y="340" font-size="14" fill="#50677E">The same three teal edges; external neighbours omitted.</text>
+<text x="32" y="389" font-size="13" fill="#50677E">Numbers show node degrees; correlation is calculated over a symmetrized edge list.</text>
+</g></svg>

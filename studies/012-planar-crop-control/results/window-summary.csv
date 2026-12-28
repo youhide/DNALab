@@ -1,0 +1,11 @@
+geometry,window,seeds,average_nodes,mean_loss,mean_difference,positive_shift,flips
+jittered,large_square,40,900,0.1785896419,0.2287050551,40,0
+jittered,matched_rectangle,40,400,0.3470387251,0.3180464361,40,39
+jittered,matched_square,40,400,0.2698908561,0.2900725129,40,40
+jittered,medium_square,40,225.7,0.3877810521,0.3540261553,40,40
+jittered,small_square,40,59.15,0.761153489,0.4114073573,40,40
+uniform,large_square,40,897.925,0.1958424674,0.1158298531,40,0
+uniform,matched_rectangle,40,396.775,0.3845683914,0.1716312852,40,31
+uniform,matched_square,40,400.275,0.2988857811,0.1580693499,40,24
+uniform,medium_square,40,221.35,0.4058485066,0.1883421519,40,34
+uniform,small_square,40,54.65,0.844656891,0.2526332662,40,38

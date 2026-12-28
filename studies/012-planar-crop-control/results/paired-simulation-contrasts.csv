@@ -1,0 +1,5 @@
+geometry,contrast,seeds,mean_paired_difference,bonferroni_bootstrap_00625,bonferroni_bootstrap_99375,positive_seed_differences
+uniform,small_minus_large,40,0.1368034132,0.1145199359,0.1592581513,39
+uniform,rectangle_minus_equal_area_square,40,0.01356193526,0.003599825482,0.0229139457,28
+jittered,small_minus_large,40,0.1827023021,0.1611870074,0.2064197695,40
+jittered,rectangle_minus_equal_area_square,40,0.0279739232,0.0188406739,0.03749178623,35

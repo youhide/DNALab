@@ -1,0 +1,11 @@
+geometry,window,seeds,mean_induced_abs_error,max_halo_abs_error,valid_guard,mean_guard_abs_error,mean_roi_edges,mean_guard_edges
+jittered,large_square,40,0.2287050551,0,40,0.003861362017,2580.85,2239.95
+jittered,matched_rectangle,40,0.3180464361,0,40,0.009290104558,1100.85,820.425
+jittered,matched_square,40,0.2900725129,0,40,0.007357781367,1120.825,900.225
+jittered,medium_square,40,0.3540261553,0,40,0.01370471655,610.6,431.2
+jittered,small_square,40,0.4114073573,0,40,0.0390091484,145.825,69.675
+uniform,large_square,40,0.1158298531,0,40,0.005631828658,2565.825,2180.15
+uniform,matched_rectangle,40,0.1716312852,0,40,0.01116296393,1084.7,768.8
+uniform,matched_square,40,0.1580693499,0,40,0.01086070311,1115.075,863.925
+uniform,medium_square,40,0.1883421519,0,40,0.01675199638,600.925,420.6
+uniform,small_square,40,0.2526332662,0,40,0.05004427129,133.55,58.3

@@ -31,6 +31,7 @@ Research notebooks for understanding how living systems protect, regulate and re
 | [011 — Degree-context audit](studies/011-degree-context-audit/) | Plant + animal networks | Can restricting degree change apparent neighbour correlation on the same edges? | 38 primary graphs; 238 repeated analysis settings; exact covariance audit |
 | [012 — Synthetic planar crop controls](studies/012-planar-crop-control/) | Artificial planar graphs | Does crop shape affect degree correlation and can a halo preserve it? | 400 synthetic crops; exact estimator check; correction recipe |
 | [013 — External empirical contact audit](studies/013-external-contact-audit/) | Mouse epidermis | Does the fixed same-edge correction transfer to another public tissue dataset? | Two regions of one mouse; 36 repeated settings; exact halo check |
+| [014 — Host liver fibrosis expression](studies/014-hcv-host-fibrosis/) | Human liver | Do bulk cirrhotic expression differences agree with anatomical compartment differences? | 60 bulk samples; 9 independent subjects across 72 repeated captures; aggregate only |
 
 **Research note:** [Boundary-dependent sign reversal in cellular contact-network degree correlations](notes/boundary-degree-context/) · preliminary synthesis of studies 011–013, for review.
 

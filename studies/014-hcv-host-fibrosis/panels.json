@@ -1,0 +1,6 @@
+{
+  "ECM structure": ["COL1A1", "COL1A2", "COL3A1", "FN1", "DCN", "LUM"],
+  "Immune-cell-associated": ["CD3D", "CD3E", "PTPRC", "LST1", "CD68", "HLA-DRA"],
+  "Hepatocyte-associated": ["ALB", "TTR", "APOA1", "CPS1", "HNF4A", "ASGR1"],
+  "Duct-associated": ["KRT7", "KRT19", "EPCAM", "SOX9"]
+}

@@ -1,0 +1,13 @@
+panel,contrast_context,genes,low_subjects,high_subjects,low_mean_z,high_mean_z,difference
+ECM structure,HP,6,5,4,-0.1020441503,-0.2400323845,-0.1379882342
+ECM structure,PT,6,5,4,0.1790996426,0.1437130192,-0.03538662346
+ECM structure,PT_minus_HP,6,5,4,0.2811437929,0.3837454037,0.1026016108
+Immune-cell-associated,HP,5,5,4,-0.4571701267,-0.4041941135,0.0529760132
+Immune-cell-associated,PT,5,5,4,0.502959796,0.3469570269,-0.156002769
+Immune-cell-associated,PT_minus_HP,5,5,4,0.9601299226,0.7511511404,-0.2089787822
+Hepatocyte-associated,HP,6,5,4,0.7431298728,0.6569009218,-0.08622895105
+Hepatocyte-associated,PT,6,5,4,-0.4887858009,-0.9748310117,-0.4860452109
+Hepatocyte-associated,PT_minus_HP,6,5,4,-1.231915674,-1.631731933,-0.3998162598
+Duct-associated,HP,4,5,4,-0.6853406685,-0.293529538,0.3918111305
+Duct-associated,PT,4,5,4,0.4416842211,0.5981000972,0.156415876
+Duct-associated,PT_minus_HP,4,5,4,1.12702489,0.8916296351,-0.2353952545

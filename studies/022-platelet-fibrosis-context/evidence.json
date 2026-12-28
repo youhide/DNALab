@@ -1,0 +1,37 @@
+{
+  "reviewed": "2026-12-28",
+  "toyama_2023": {
+    "source": "https://doi.org/10.1186/s12876-023-02829-w",
+    "treated_total": 115,
+    "svr_baseline_n": 110,
+    "year_5_platelet_n": 64,
+    "platelet_means_thousands_per_ul": [102, 120, 138],
+    "platelet_years": [0, 1, 5],
+    "short_term_subset_n": 63,
+    "short_term_platelet_means_thousands_per_ul": [102, 113],
+    "short_term_weeks": [0, 4],
+    "fib4_means": [6.67, 4.85],
+    "fib4_years": [0, 1],
+    "splenic_index_means": [37.4, 33.1],
+    "splenic_index_years": [0, 2]
+  },
+  "advanced_fibrosis_2020": {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/32250721/",
+    "participants": 915,
+    "platelet_medians_thousands_per_ul": [107, 120],
+    "platelet_iqr": [[84, 127], [87, 153]],
+    "timepoints": ["Baseline", "End of treatment"],
+    "svr24_note": "Source reports no additional aggregate change after end of treatment to SVR24."
+  },
+  "historical_cohort": {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/26647353/",
+    "participants": 464,
+    "svr_participants": 187,
+    "median_change_svr_thousands_per_ul": 35,
+    "median_change_non_svr_thousands_per_ul": -17,
+    "spleen_subgroup_n": 209,
+    "spleen_median_change_svr_cm": -1.0,
+    "spleen_median_change_non_svr_cm": 0.6,
+    "platelet_spleen_change_correlation": -0.41
+  }
+}

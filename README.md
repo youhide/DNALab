@@ -39,6 +39,7 @@ Research notebooks for understanding how living systems protect, regulate and re
 | [019 — Disease regression evidence map](studies/019-regression-evidence-map/) | Human clinical evidence | What distinguishes molecular change, regression, remission, cure and functional recovery? | Official clinical guidance and attributed aggregate endpoints; not a treatment plan |
 | [020 — Paired recovery expression audit](studies/020-paired-recovery/) | Human liver | Are longitudinal host-expression changes consistent with tissue recovery measurements? | Nine immediate EOT pairs; 19 separate year-one archived pairs; explicit outcome metadata discrepancy |
 | [021 — HIV recovery evidence](studies/021-hiv-recovery/) | Human clinical and population evidence | Why is sustained suppression distinct from cure and immune recovery? | WHO cascade denominators; two published longitudinal immune cohorts; exceptional remission context |
+| [022 — Platelets and fibrosis context](studies/022-platelet-fibrosis-context/) | Human clinical evidence | Does platelet recovery establish fibrosis regression? | Three published aggregate cohorts; denominator-dependence illustration |
 
 **Research note:** [Boundary-dependent sign reversal in cellular contact-network degree correlations](notes/boundary-degree-context/) · preliminary synthesis of studies 011–013, for review.
 

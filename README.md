@@ -49,6 +49,7 @@ Research notebooks for understanding how living systems protect, regulate and re
 | [029 — Lizard tail regrowth context](studies/029-lizard-recovery-context/) | *Anolis carolinensis* | Does molecular similarity depend on temporal reference and cell weighting? | Ten archived libraries, 36,510 barcodes; matched-date and day-zero comparisons under four weighting/filter conditions |
 | [030 — Skin recovery in spiny and laboratory mice](studies/030-spiny-mouse-skin-context/) | *Acomys cahirinus* + *Mus musculus* | Is approach toward unwounded tissue similar during differing repair outcomes? | 23 libraries, 14,548 shared features; four distances and leave-one-baseline sensitivity |
 | [031 — Mouse digit-tip recovery context](studies/031-mouse-digit-recovery-context/) | *Mus musculus* digit tips | Does aggregate expression steadily approach an unamputated reference? | Six archived libraries, 50,040 barcodes; day 17 closest under eight sensitivity measures, day 28 farther |
+| [032 — Cell-state reprogramming: identifiability](studies/032-state-transition-identifiability/) | Abstract mathematical model | Can repeated state-count snapshots determine individual state changes? | 54,800 feasible two-step tables; exact exhaustive check of 2,025 margin pairs; no biological data |
 
 **Comparative botany:** [Cannabis sativa source eligibility](notes/cannabis-comparative-botany/) · archived anatomical and general cellular-expression evidence; quantitative contact-network validation pending.
 

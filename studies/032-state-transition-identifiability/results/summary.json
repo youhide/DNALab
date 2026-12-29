@@ -1,0 +1,107 @@
+{
+  "abstract_only": true,
+  "snapshots": [
+    [
+      12,
+      6,
+      2
+    ],
+    [
+      8,
+      8,
+      4
+    ],
+    [
+      6,
+      8,
+      6
+    ]
+  ],
+  "steps": [
+    {
+      "initial": [
+        12,
+        6,
+        2
+      ],
+      "terminal": [
+        8,
+        8,
+        4
+      ],
+      "feasible_tables": 137,
+      "min_switches": 4,
+      "max_switches": 20,
+      "min_example": [
+        8,
+        2,
+        2,
+        0,
+        6,
+        0,
+        0,
+        0,
+        2
+      ],
+      "max_example": [
+        0,
+        8,
+        4,
+        6,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      "min_A_to_C": 0,
+      "max_A_to_C": 4
+    },
+    {
+      "initial": [
+        8,
+        8,
+        4
+      ],
+      "terminal": [
+        6,
+        8,
+        6
+      ],
+      "feasible_tables": 400,
+      "min_switches": 2,
+      "max_switches": 20,
+      "min_example": [
+        6,
+        0,
+        2,
+        0,
+        8,
+        0,
+        0,
+        0,
+        4
+      ],
+      "max_example": [
+        0,
+        4,
+        4,
+        6,
+        0,
+        2,
+        0,
+        4,
+        0
+      ],
+      "min_A_to_C": 0,
+      "max_A_to_C": 6
+    }
+  ],
+  "feasible_two_step_table_sequences": 54800,
+  "exhaustive": {
+    "total_entities": 8,
+    "margin_pairs": 2025,
+    "all_integer_tables": 12870,
+    "pairs_nonidentifiable": 1764
+  }
+}

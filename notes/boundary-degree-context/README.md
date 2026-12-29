@@ -2,7 +2,7 @@
 
 **Computational research note · preliminary, for critical review · not peer-reviewed**
 
-Updated 2026-12-29: incorporates studies 023–025 without replacing the earlier results.
+Updated 2026-12-29: incorporates studies 023–026 without replacing the earlier results.
 
 ## Abstract
 
@@ -63,6 +63,10 @@ The fixed metric transferred to an independently authored mouse dataset in 013. 
 
 The largest downward shift in 024 is −0.3966. Of its 64 sign flips, 23 have both |r| ≥ 0.05, including flips in both directions. This threshold is descriptive, not a test of significance. These repeated settings are not independent biological samples; do not pool their counts into an estimated prevalence in nature.
 
+[026](../../studies/026-meristem-context/RESULTS.md) extends the fixed audit to eight individually identified wild-type Arabidopsis shoot apical meristems from Matz et al. (2022). All eight first-frame central-half x crops shift upward on 3,323 retained contacts overall; seven flip, including two with both absolute correlations ≥ 0.05. Across all 240 repeated cuts and frames, 207 increase, 33 decrease, 111 flip negative-to-positive and 14 positive-to-negative. Every plant has a downward counterexample. The halo exactly recovers the source degrees and correlation throughout. The authors already calculate central-cell network features using the whole available contact graph, so we do not imply a flaw in their published method. Distinct plant IDs strengthen the measurement-context transfer but do not show a new biological mechanism.
+
+![Measured meristem context in eight identified plants](../../studies/026-meristem-context/figures/meristem-context.svg)
+
 ## Depth context: a different kind of incomplete contact graph
 
 [025](../../studies/025-depth-context/RESULTS.md) retains the apical edge set E0 of the same six disc IDs from 024 and compares endpoint degrees on E0 with degrees after accumulating all observed contacts through deeper layers. This is a cumulative contact union across sections of a static specimen, rather than a time series or a signal-transmission measurement. Its contrast is **cumulative minus apical r**, not the spatial-crop-minus-original direction used above.
@@ -91,13 +95,13 @@ An induced spatial crop loses only contacts reaching outside its vertex set, so 
 
 Retain the contact graph, freeze S and measure correlation on E(S) using original-context degree. A one-hop graph halo preserves the degrees exactly whenever every neighbour is known. Across all 400 synthetic crops and 36 external sensitivity settings the corrected result matches the corresponding reference to floating-point precision. A guard ring cannot restore unseen data: compute degree within the entire available crop for guard-retained endpoints, specify the new edge set, and report retained counts and sensitivity to the guard choices. The guard is exact on its narrower reference edge set when complete degrees are available, but not an exact estimator of the original ROI-wide correlation. In the mouse audit its mean absolute difference from the ROI reference was 0.0243 (maximum 0.0740).
 
-The plant and fly graph selections were exploratory and already partially inspected in 010; we do not describe them as blinded validation. Mouse 013, embryo 023 and discs 024 are external-source checks of the same-edge distinction, not specimen-level replication. The six disc IDs in 024 and 025 are reused, not independent datasets. Full archival adjacency is a reference, not verified complete microscopy. Different stages, tissues, archive procedures and inferred contacts prohibit comparisons of correlation magnitudes as biological effects. No animal-level significance or causal inference is reported.
+The plant and fly graph selections were exploratory and already partially inspected in 010; we do not describe them as blinded validation. Mouse 013, embryo 023 and discs 024 and meristems 026 are external-source checks of the same-edge distinction, not specimen-level replication. The six disc IDs in 024 and 025 are reused, not independent datasets. Full archival adjacency is a reference, not verified complete microscopy. Different stages, tissues, archive procedures and inferred contacts prohibit comparisons of correlation magnitudes as biological effects. No animal-level significance or causal inference is reported.
 
 ## Prior work and review questions
 
 Carter et al. already described the tendency of highly connected pavement cells to be adjacent to cells with fewer neighbours, in the context of Aboav–Weaire relations. The mean-neighbour-degree relationship in that work is not the same statistic as symmetrized Pearson edge correlation. Sánchez-Gutiérrez et al. and EpiGraph investigated organization beyond polygon counts. Generic network sampling effects on degree and correlation were documented before this note. We have not established priority or novelty of the tissue-specific same-edge comparison; the useful deliverable is a reproducible audit and explicit correction recipe, not a claim of a world-first.
 
-1. Can a held-out, separately curated contact graph with verified donor identities and multiple organisms corroborate the estimator sensitivity? The independently identified five-disc archive remains untested due to download failure.
+1. Can further held-out, separately curated animal contact graphs with verified donor identities corroborate the estimator sensitivity? The independently identified five-disc archive remains untested due to download failure.
 2. Does the effect persist under alternative independently validated contact reconstruction and physical-scale matched windows, including uncertain or fragmented labels?
 3. How often are original-context and induced-context degrees conflated in existing analyses? This requires an audit of their methods and software, not an assumption that prior conclusions are wrong.
 
@@ -120,6 +124,7 @@ python -m pip install -r studies/024-wing-disc-context/requirements.txt
 python studies/024-wing-disc-context/analyze.py --cache /path/to/private/cache
 python -m pip install -r studies/025-depth-context/requirements.txt
 python studies/025-depth-context/analyze.py --cache /path/to/private/cache --offline
+python studies/026-meristem-context/analyze.py --cache /path/to/meristem/cache
 ```
 
 See each study's README for exact command options and dependency versions, source manifest, quality controls, and tests. No original microscopy images are redistributed. All evidence is computational; no medical, therapeutic or other intervention claim is made.
@@ -135,3 +140,5 @@ See each study's README for exact command options and dependency versions, sourc
 
 - Brauns F et al. (2024). *The geometric basis of epithelial convergent extension*. eLife. [doi:10.7554/eLife.95521](https://doi.org/10.7554/eLife.95521).
 - Paci G et al. (2026). *3D epithelial cell topology tunes signaling range to promote precise patterning*. PNAS. [doi:10.1073/pnas.2522727123](https://doi.org/10.1073/pnas.2522727123).
+
+- Matz TW et al. (2022). *Topological properties accurately predict cell division events and organization of shoot apical meristem in Arabidopsis thaliana*. Development. [doi:10.1242/dev.201024](https://doi.org/10.1242/dev.201024).

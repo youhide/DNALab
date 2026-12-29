@@ -1,0 +1,68 @@
+{
+  "ddRAD_tags": {
+    "by_taxon": {
+      "gracilis": 22,
+      "pervillei": 44,
+      "rafflesiana_s.l.": 75
+    },
+    "male_specific_union": 135,
+    "pair_intersections": {
+      "gracilis__pervillei": 0,
+      "gracilis__rafflesiana_s.l.": 6,
+      "pervillei__rafflesiana_s.l.": 0
+    },
+    "rows": 183,
+    "sex_associated_only": 48,
+    "shared_all_three": 0,
+    "shared_exactly_two": 6,
+    "single_taxon": 129
+  },
+  "direct_transcripts": {
+    "by_taxon": {
+      "gracilis": 4,
+      "pervillei": 2,
+      "rafflesiana_s.l.": 7
+    },
+    "male_specific_union": 7,
+    "pair_intersections": {
+      "gracilis__pervillei": 0,
+      "gracilis__rafflesiana_s.l.": 4,
+      "pervillei__rafflesiana_s.l.": 2
+    },
+    "rows": 7,
+    "sex_associated_only": 0,
+    "shared_all_three": 0,
+    "shared_exactly_two": 6,
+    "single_taxon": 1
+  },
+  "shared_prefixes": 2,
+  "short_tag_shared_fraction": 0.044444444444444446,
+  "source_sha256": "9987f67fc1c136d33a2e14f4b30ff738b66e6ff5f1d08e85d42f50c6269c970a",
+  "tag_to_transcript": {
+    "distinct_transcript_ids": 38,
+    "matched_tag_rows": 41
+  },
+  "transcript_prefix_groups": {
+    "TR43377": {
+      "records": 4,
+      "taxa": [
+        "gracilis",
+        "rafflesiana_s.l."
+      ]
+    },
+    "TR46308": {
+      "records": 2,
+      "taxa": [
+        "pervillei",
+        "rafflesiana_s.l."
+      ]
+    },
+    "TR75201": {
+      "records": 1,
+      "taxa": [
+        "rafflesiana_s.l."
+      ]
+    }
+  },
+  "transcript_shared_fraction": 0.8571428571428571
+}

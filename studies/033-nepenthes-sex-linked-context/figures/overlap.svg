@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="350" viewBox="0 0 900 350">
+<rect width="900" height="350" fill="#171c29" rx="14"/>
+<g fill="#edf2fa" font-family="sans-serif">
+<text x="36" y="40" font-size="23">Nepenthes: shared male-specific records</text>
+<text x="36" y="66" font-size="13" fill="#adb9d1">Published Table S10 • selected candidates, not genome-wide sensitivity</text>
+<text x="36" y="122" font-size="15">Short RAD tags</text>
+<rect x="290" y="104" width="470" height="24" rx="5" fill="#35435a"/>
+<rect x="290" y="104" width="20.889" height="24" rx="5" fill="#6ee7bc"/>
+<text x="775" y="122" font-size="15">6/135</text>
+<text x="36" y="190" font-size="15">Direct transcript records</text>
+<rect x="290" y="172" width="470" height="24" rx="5" fill="#35435a"/>
+<rect x="290" y="172" width="402.857" height="24" rx="5" fill="#6ee7bc"/>
+<text x="775" y="190" font-size="15">6/7</text>
+<text x="36" y="258" font-size="15">Transcript prefix groups</text>
+<rect x="290" y="240" width="470" height="24" rx="5" fill="#35435a"/>
+<rect x="290" y="240" width="313.333" height="24" rx="5" fill="#6ee7bc"/>
+<text x="775" y="258" font-size="15">2/3</text>
+<text x="36" y="321" font-size="13" fill="#adb9d1">Different record types and candidate selection; percentages are not comparable assay performance.</text>
+</g></svg>

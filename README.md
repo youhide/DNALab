@@ -51,9 +51,11 @@ Research notebooks for understanding how living systems protect, regulate and re
 | [031 — Mouse digit-tip recovery context](studies/031-mouse-digit-recovery-context/) | *Mus musculus* digit tips | Does aggregate expression steadily approach an unamputated reference? | Six archived libraries, 50,040 barcodes; day 17 closest under eight sensitivity measures, day 28 farther |
 | [032 — Cell-state reprogramming: identifiability](studies/032-state-transition-identifiability/) | Abstract mathematical model | Can repeated state-count snapshots determine individual state changes? | 54,800 feasible two-step tables; exact exhaustive check of 2,025 margin pairs; no biological data |
 
+| [033 — Nepenthes sex-linked evidence context](studies/033-nepenthes-sex-linked-context/) | *Nepenthes* | Does cross-taxon candidate overlap depend on sequence representation? | 183 short-tag rows, seven transcript records and three assembly prefixes; selected-set comparison |
+
 **Comparative botany:** [Cannabis sativa source eligibility](notes/cannabis-comparative-botany/) · archived anatomical and general cellular-expression evidence; quantitative contact-network validation pending.
 
-**Comparative carnivorous plants:** [Nepenthes, Dionaea, Drosera and Sarracenia source registry](notes/carnivorous-plant-biology/) · specimen and tissue context; initial response and morphology-context audits in 027–028.
+**Comparative carnivorous plants:** [Nepenthes, Dionaea, Drosera and Sarracenia source registry](notes/carnivorous-plant-biology/) · specimen and tissue context; response, morphology and sex-linked evidence audits in 027–028 and 033.
 
 **Research note:** [Boundary-dependent sign reversal in cellular contact-network degree correlations](notes/boundary-degree-context/) · preliminary synthesis of studies 011–013 and 023–026, including spatial and depth-context limits, for review.
 

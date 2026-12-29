@@ -1,0 +1,436 @@
+{
+  "qc": [
+    {
+      "sample": "D0",
+      "gsm": "GSM7476129",
+      "features": 21555,
+      "barcodes": 5419,
+      "nonzero": 5419,
+      "strict_retained": 5236,
+      "total_umis": 16065682
+    },
+    {
+      "sample": "D1",
+      "gsm": "GSM7476130",
+      "features": 21555,
+      "barcodes": 4316,
+      "nonzero": 4316,
+      "strict_retained": 4093,
+      "total_umis": 15103820
+    },
+    {
+      "sample": "D3",
+      "gsm": "GSM7476131",
+      "features": 21555,
+      "barcodes": 5872,
+      "nonzero": 5872,
+      "strict_retained": 5686,
+      "total_umis": 12353225
+    },
+    {
+      "sample": "D7",
+      "gsm": "GSM7476132",
+      "features": 21555,
+      "barcodes": 2526,
+      "nonzero": 2526,
+      "strict_retained": 2319,
+      "total_umis": 14060418
+    },
+    {
+      "sample": "D14O",
+      "gsm": "GSM7476133",
+      "features": 21555,
+      "barcodes": 2127,
+      "nonzero": 2127,
+      "strict_retained": 1511,
+      "total_umis": 3378704
+    },
+    {
+      "sample": "D14R",
+      "gsm": "GSM7476134",
+      "features": 21555,
+      "barcodes": 3418,
+      "nonzero": 3418,
+      "strict_retained": 503,
+      "total_umis": 1194602
+    },
+    {
+      "sample": "D21O",
+      "gsm": "GSM7476135",
+      "features": 21555,
+      "barcodes": 4289,
+      "nonzero": 4289,
+      "strict_retained": 3429,
+      "total_umis": 14053830
+    },
+    {
+      "sample": "D21R",
+      "gsm": "GSM7476136",
+      "features": 21555,
+      "barcodes": 2474,
+      "nonzero": 2474,
+      "strict_retained": 2270,
+      "total_umis": 8320275
+    },
+    {
+      "sample": "D28O",
+      "gsm": "GSM7476137",
+      "features": 21555,
+      "barcodes": 2964,
+      "nonzero": 2964,
+      "strict_retained": 2880,
+      "total_umis": 10999227
+    },
+    {
+      "sample": "D28R",
+      "gsm": "GSM7476138",
+      "features": 21555,
+      "barcodes": 3105,
+      "nonzero": 3105,
+      "strict_retained": 2935,
+      "total_umis": 9530085
+    }
+  ],
+  "feature_count": 21555,
+  "metadata_versions": [
+    "%metadata_json: {\"software_version\": \"cellranger-6.1.2\", \"format_version\": 2}"
+  ],
+  "distances": [
+    {
+      "method": "summed",
+      "day": 14,
+      "contrast": "regrown_vs_original",
+      "js": 0.4396522309100071,
+      "hellinger": 0.37722862335529805
+    },
+    {
+      "method": "summed",
+      "day": 14,
+      "contrast": "regrown_vs_day0",
+      "js": 0.5064058583205854,
+      "hellinger": 0.44050771805915045
+    },
+    {
+      "method": "summed",
+      "day": 14,
+      "contrast": "original_vs_day0",
+      "js": 0.2048117736265348,
+      "hellinger": 0.17467819931104467
+    },
+    {
+      "method": "summed",
+      "day": 21,
+      "contrast": "regrown_vs_original",
+      "js": 0.3067681708791316,
+      "hellinger": 0.2604501134072979
+    },
+    {
+      "method": "summed",
+      "day": 21,
+      "contrast": "regrown_vs_day0",
+      "js": 0.2225463900984197,
+      "hellinger": 0.18792695290540012
+    },
+    {
+      "method": "summed",
+      "day": 21,
+      "contrast": "original_vs_day0",
+      "js": 0.42692017794224907,
+      "hellinger": 0.3674336749334563
+    },
+    {
+      "method": "summed",
+      "day": 28,
+      "contrast": "regrown_vs_original",
+      "js": 0.20769792240640728,
+      "hellinger": 0.17990524478557723
+    },
+    {
+      "method": "summed",
+      "day": 28,
+      "contrast": "regrown_vs_day0",
+      "js": 0.42486401166814786,
+      "hellinger": 0.3655143442091686
+    },
+    {
+      "method": "summed",
+      "day": 28,
+      "contrast": "original_vs_day0",
+      "js": 0.402144252735211,
+      "hellinger": 0.3425803768241636
+    },
+    {
+      "method": "summed",
+      "day": 1,
+      "contrast": "early_vs_day0",
+      "js": 0.23947641902480366,
+      "hellinger": 0.20134112545727315
+    },
+    {
+      "method": "summed",
+      "day": 3,
+      "contrast": "early_vs_day0",
+      "js": 0.33399099925420656,
+      "hellinger": 0.28377450122635633
+    },
+    {
+      "method": "summed",
+      "day": 7,
+      "contrast": "early_vs_day0",
+      "js": 0.455584621023651,
+      "hellinger": 0.3913117905526661
+    },
+    {
+      "method": "equal_barcode",
+      "day": 14,
+      "contrast": "regrown_vs_original",
+      "js": 0.33597327345504246,
+      "hellinger": 0.28623369387356057
+    },
+    {
+      "method": "equal_barcode",
+      "day": 14,
+      "contrast": "regrown_vs_day0",
+      "js": 0.44516035851714963,
+      "hellinger": 0.38804868657068203
+    },
+    {
+      "method": "equal_barcode",
+      "day": 14,
+      "contrast": "original_vs_day0",
+      "js": 0.2938071912902397,
+      "hellinger": 0.25190090113804964
+    },
+    {
+      "method": "equal_barcode",
+      "day": 21,
+      "contrast": "regrown_vs_original",
+      "js": 0.25828081008574777,
+      "hellinger": 0.21989022449746531
+    },
+    {
+      "method": "equal_barcode",
+      "day": 21,
+      "contrast": "regrown_vs_day0",
+      "js": 0.2716520978195214,
+      "hellinger": 0.23128131600784646
+    },
+    {
+      "method": "equal_barcode",
+      "day": 21,
+      "contrast": "original_vs_day0",
+      "js": 0.34182382901759933,
+      "hellinger": 0.2942106423042963
+    },
+    {
+      "method": "equal_barcode",
+      "day": 28,
+      "contrast": "regrown_vs_original",
+      "js": 0.26027472193845586,
+      "hellinger": 0.2269233905915124
+    },
+    {
+      "method": "equal_barcode",
+      "day": 28,
+      "contrast": "regrown_vs_day0",
+      "js": 0.25019714629537376,
+      "hellinger": 0.21662031992868305
+    },
+    {
+      "method": "equal_barcode",
+      "day": 28,
+      "contrast": "original_vs_day0",
+      "js": 0.34682211096853044,
+      "hellinger": 0.29548457734555905
+    },
+    {
+      "method": "equal_barcode",
+      "day": 1,
+      "contrast": "early_vs_day0",
+      "js": 0.1810028377495611,
+      "hellinger": 0.15236229699230086
+    },
+    {
+      "method": "equal_barcode",
+      "day": 3,
+      "contrast": "early_vs_day0",
+      "js": 0.13710341391530828,
+      "hellinger": 0.11658353436131444
+    },
+    {
+      "method": "equal_barcode",
+      "day": 7,
+      "contrast": "early_vs_day0",
+      "js": 0.2782707534978188,
+      "hellinger": 0.23529172180823504
+    },
+    {
+      "method": "strict_summed",
+      "day": 14,
+      "contrast": "regrown_vs_original",
+      "js": 0.45810341451878783,
+      "hellinger": 0.41699849002370565
+    },
+    {
+      "method": "strict_summed",
+      "day": 14,
+      "contrast": "regrown_vs_day0",
+      "js": 0.6129874741528649,
+      "hellinger": 0.5620233838464526
+    },
+    {
+      "method": "strict_summed",
+      "day": 14,
+      "contrast": "original_vs_day0",
+      "js": 0.2644948540082976,
+      "hellinger": 0.22518668080851342
+    },
+    {
+      "method": "strict_summed",
+      "day": 21,
+      "contrast": "regrown_vs_original",
+      "js": 0.3171769307648611,
+      "hellinger": 0.26956979809912207
+    },
+    {
+      "method": "strict_summed",
+      "day": 21,
+      "contrast": "regrown_vs_day0",
+      "js": 0.2329482382515107,
+      "hellinger": 0.19665824699572387
+    },
+    {
+      "method": "strict_summed",
+      "day": 21,
+      "contrast": "original_vs_day0",
+      "js": 0.45145172077710677,
+      "hellinger": 0.38938949292283154
+    },
+    {
+      "method": "strict_summed",
+      "day": 28,
+      "contrast": "regrown_vs_original",
+      "js": 0.20264069828371795,
+      "hellinger": 0.17630327983954946
+    },
+    {
+      "method": "strict_summed",
+      "day": 28,
+      "contrast": "regrown_vs_day0",
+      "js": 0.422270562742665,
+      "hellinger": 0.3636361412566832
+    },
+    {
+      "method": "strict_summed",
+      "day": 28,
+      "contrast": "original_vs_day0",
+      "js": 0.40555123020937583,
+      "hellinger": 0.3455307329877805
+    },
+    {
+      "method": "strict_summed",
+      "day": 1,
+      "contrast": "early_vs_day0",
+      "js": 0.23886323056966685,
+      "hellinger": 0.20086035034838892
+    },
+    {
+      "method": "strict_summed",
+      "day": 3,
+      "contrast": "early_vs_day0",
+      "js": 0.33880546976119014,
+      "hellinger": 0.28790729883121235
+    },
+    {
+      "method": "strict_summed",
+      "day": 7,
+      "contrast": "early_vs_day0",
+      "js": 0.4542103932666172,
+      "hellinger": 0.3900926807892242
+    },
+    {
+      "method": "strict_equal_barcode",
+      "day": 14,
+      "contrast": "regrown_vs_original",
+      "js": 0.3694718914948165,
+      "hellinger": 0.3314142125408173
+    },
+    {
+      "method": "strict_equal_barcode",
+      "day": 14,
+      "contrast": "regrown_vs_day0",
+      "js": 0.569485618317473,
+      "hellinger": 0.5168133760285839
+    },
+    {
+      "method": "strict_equal_barcode",
+      "day": 14,
+      "contrast": "original_vs_day0",
+      "js": 0.3545244168798697,
+      "hellinger": 0.3038877744381629
+    },
+    {
+      "method": "strict_equal_barcode",
+      "day": 21,
+      "contrast": "regrown_vs_original",
+      "js": 0.2672856175731689,
+      "hellinger": 0.2275319434936567
+    },
+    {
+      "method": "strict_equal_barcode",
+      "day": 21,
+      "contrast": "regrown_vs_day0",
+      "js": 0.2872023150162528,
+      "hellinger": 0.24442867863133919
+    },
+    {
+      "method": "strict_equal_barcode",
+      "day": 21,
+      "contrast": "original_vs_day0",
+      "js": 0.38955870596170955,
+      "hellinger": 0.33576137576791887
+    },
+    {
+      "method": "strict_equal_barcode",
+      "day": 28,
+      "contrast": "regrown_vs_original",
+      "js": 0.26519000503094464,
+      "hellinger": 0.2316503802104801
+    },
+    {
+      "method": "strict_equal_barcode",
+      "day": 28,
+      "contrast": "regrown_vs_day0",
+      "js": 0.2500447799402687,
+      "hellinger": 0.2170457193993567
+    },
+    {
+      "method": "strict_equal_barcode",
+      "day": 28,
+      "contrast": "original_vs_day0",
+      "js": 0.35571452210588334,
+      "hellinger": 0.3030796493456534
+    },
+    {
+      "method": "strict_equal_barcode",
+      "day": 1,
+      "contrast": "early_vs_day0",
+      "js": 0.18327310335767952,
+      "hellinger": 0.15428479018193675
+    },
+    {
+      "method": "strict_equal_barcode",
+      "day": 3,
+      "contrast": "early_vs_day0",
+      "js": 0.13712996733499147,
+      "hellinger": 0.11659856799397227
+    },
+    {
+      "method": "strict_equal_barcode",
+      "day": 7,
+      "contrast": "early_vs_day0",
+      "js": 0.267803967162958,
+      "hellinger": 0.22667305665817386
+    }
+  ]
+}

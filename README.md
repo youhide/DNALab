@@ -46,6 +46,7 @@ Research notebooks for understanding how living systems protect, regulate and re
 | [026 — Individually identified plant meristems](studies/026-meristem-context/) | *Arabidopsis thaliana* shoot apices | Does the same-edge audit generalize across distinct plants? | Eight WT plants, 40 frames, 240 settings; seven primary sign reversals, bidirectional counterexamples |
 | [027 — Venus flytrap temporal response context](studies/027-dionaea-response-context/) | *Dionaea muscipula* | How stable are detected transcript sets across two time-matched contrasts? | Two archived tests, 14,703 common targets; 12 shared discoveries at original q ≤ 0.05 |
 | [028 — Sarracenia morphogenesis context](studies/028-sarracenia-morphogenesis-context/) | *Sarracenia purpurea* | Can observed division angles and tissue geometry determine causal order? | 254 published cell observations; six displayed tests; 768 abstract simulations with exact endpoints |
+| [029 — Lizard tail regrowth context](studies/029-lizard-recovery-context/) | *Anolis carolinensis* | Does molecular similarity depend on temporal reference and cell weighting? | Ten archived libraries, 36,510 barcodes; matched-date and day-zero comparisons under four weighting/filter conditions |
 
 **Comparative botany:** [Cannabis sativa source eligibility](notes/cannabis-comparative-botany/) · archived anatomical and general cellular-expression evidence; quantitative contact-network validation pending.
 

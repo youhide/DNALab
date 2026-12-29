@@ -40,6 +40,7 @@ Research notebooks for understanding how living systems protect, regulate and re
 | [020 — Paired recovery expression audit](studies/020-paired-recovery/) | Human liver | Are longitudinal host-expression changes consistent with tissue recovery measurements? | Nine immediate EOT pairs; 19 separate year-one archived pairs; explicit outcome metadata discrepancy |
 | [021 — HIV recovery evidence](studies/021-hiv-recovery/) | Human clinical and population evidence | Why is sustained suppression distinct from cure and immune recovery? | WHO cascade denominators; two published longitudinal immune cohorts; exceptional remission context |
 | [022 — Platelets and fibrosis context](studies/022-platelet-fibrosis-context/) | Human clinical evidence | Does platelet recovery establish fibrosis regression? | Three published aggregate cohorts; denominator-dependence illustration |
+| [023 — Annotated embryo contact-network context](studies/023-annotated-embryo-context/) | *Drosophila melanogaster* embryo | Does same-edge crop sensitivity persist with source-provided contacts? | One archived embryo, 60 frames, 540 repeated cuts; 18 downward shifts; exact halo recovery |
 
 **Research note:** [Boundary-dependent sign reversal in cellular contact-network degree correlations](notes/boundary-degree-context/) · preliminary synthesis of studies 011–013, for review.
 

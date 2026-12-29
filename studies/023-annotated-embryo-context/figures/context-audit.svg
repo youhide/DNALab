@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560" role="img" aria-labelledby="title desc">
+<title id="title">Same-edge degree-context comparison in one embryonic recording</title>
+<desc id="desc">Time series of cropped and original degree correlations and counts of upward shifts and reversals across repeated windows.</desc>
+<rect width="900" height="560" rx="12" fill="#101827"/>
+<text x="32" y="32" font-family="sans-serif" font-size="20" fill="#e5e7eb" text-anchor="start" font-weight="700">DNALab 023 • Archived Drosophila embryo contact network</text>
+<text x="32" y="56" font-family="sans-serif" font-size="14" fill="#a1b2c8" text-anchor="start" font-weight="400">One recording • 60 snapshots • exact same retained edges</text>
+<line x1="74" y1="320.0" x2="866" y2="320.0" stroke="#253248" stroke-width="1"/>
+<text x="65" y="325.0" font-family="sans-serif" font-size="12" fill="#a1b2c8" text-anchor="end" font-weight="400">-0.20</text>
+<line x1="74" y1="274.0" x2="866" y2="274.0" stroke="#253248" stroke-width="1"/>
+<text x="65" y="279.0" font-family="sans-serif" font-size="12" fill="#a1b2c8" text-anchor="end" font-weight="400">-0.15</text>
+<line x1="74" y1="228.0" x2="866" y2="228.0" stroke="#253248" stroke-width="1"/>
+<text x="65" y="233.0" font-family="sans-serif" font-size="12" fill="#a1b2c8" text-anchor="end" font-weight="400">-0.10</text>
+<line x1="74" y1="181.99999999999997" x2="866" y2="181.99999999999997" stroke="#253248" stroke-width="1"/>
+<text x="65" y="186.99999999999997" font-family="sans-serif" font-size="12" fill="#a1b2c8" text-anchor="end" font-weight="400">-0.05</text>
+<line x1="74" y1="136.0" x2="866" y2="136.0" stroke="#64748b" stroke-width="1"/>
+<text x="65" y="141.0" font-family="sans-serif" font-size="12" fill="#a1b2c8" text-anchor="end" font-weight="400">+0.00</text>
+<line x1="74" y1="90.0" x2="866" y2="90.0" stroke="#253248" stroke-width="1"/>
+<text x="65" y="95.0" font-family="sans-serif" font-size="12" fill="#a1b2c8" text-anchor="end" font-weight="400">+0.05</text>
+<text x="74.0" y="340" font-family="sans-serif" font-size="12" fill="#a1b2c8" text-anchor="middle" font-weight="400">1</text>
+<text x="194.81355932203388" y="340" font-family="sans-serif" font-size="12" fill="#a1b2c8" text-anchor="middle" font-weight="400">10</text>
+<text x="329.0508474576271" y="340" font-family="sans-serif" font-size="12" fill="#a1b2c8" text-anchor="middle" font-weight="400">20</text>
+<text x="463.2881355932203" y="340" font-family="sans-serif" font-size="12" fill="#a1b2c8" text-anchor="middle" font-weight="400">30</text>
+<text x="597.5254237288135" y="340" font-family="sans-serif" font-size="12" fill="#a1b2c8" text-anchor="middle" font-weight="400">40</text>
+<text x="731.7627118644068" y="340" font-family="sans-serif" font-size="12" fill="#a1b2c8" text-anchor="middle" font-weight="400">50</text>
+<text x="866.0" y="340" font-family="sans-serif" font-size="12" fill="#a1b2c8" text-anchor="middle" font-weight="400">60</text>
+<polyline points="74.0,257.7 87.4,269.4 100.8,263.4 114.3,268.7 127.7,267.1 141.1,266.1 154.5,271.0 168.0,268.2 181.4,274.7 194.8,274.0 208.2,273.6 221.7,277.2 235.1,276.8 248.5,273.1 261.9,276.8 275.4,277.2 288.8,282.1 302.2,289.2 315.6,284.2 329.1,286.0 342.5,288.7 355.9,294.7 369.3,292.7 382.7,283.9 396.2,291.0 409.6,282.5 423.0,266.6 436.4,259.7 449.9,279.0 463.3,265.5 476.7,289.6 490.1,289.6 503.6,291.6 517.0,298.9 530.4,290.5 543.8,277.5 557.3,286.8 570.7,272.9 584.1,279.7 597.5,265.0 610.9,262.4 624.4,209.9 637.8,208.7 651.2,202.2 664.6,203.6 678.1,202.6 691.5,198.8 704.9,194.1 718.3,202.5 731.8,191.5 745.2,192.0 758.6,184.9 772.0,187.4 785.5,241.9 798.9,273.3 812.3,238.2 825.7,301.2 839.2,234.2 852.6,304.3 866.0,285.2" fill="none" stroke="#7dd3fc" stroke-width="2.5"/>
+<polyline points="74.0,118.5 87.4,130.9 100.8,124.9 114.3,131.9 127.7,124.4 141.1,127.9 154.5,136.4 168.0,128.1 181.4,135.5 194.8,135.8 208.2,137.4 221.7,142.0 235.1,141.4 248.5,140.7 261.9,141.1 275.4,149.4 288.8,160.8 302.2,163.5 315.6,163.9 329.1,168.1 342.5,176.1 355.9,181.1 369.3,184.5 382.7,176.9 396.2,175.4 409.6,174.7 423.0,195.3 436.4,198.4 449.9,185.0 463.3,187.2 476.7,184.5 490.1,186.6 503.6,190.9 517.0,199.0 530.4,184.1 543.8,173.9 557.3,191.3 570.7,192.1 584.1,181.0 597.5,179.0 610.9,164.6 624.4,205.2 637.8,212.2 651.2,207.4 664.6,221.1 678.1,217.8 691.5,208.9 704.9,196.8 718.3,203.8 731.8,191.9 745.2,192.0 758.6,182.9 772.0,191.3 785.5,210.4 798.9,201.1 812.3,197.9 825.7,201.5 839.2,214.8 852.6,217.4 866.0,215.1" fill="none" stroke="#fb7185" stroke-width="2.5"/>
+<line x1="78" y1="359" x2="100" y2="359" stroke="#7dd3fc" stroke-width="3"/>
+<text x="108" y="364" font-family="sans-serif" font-size="13" fill="#7dd3fc" text-anchor="start" font-weight="400">Reference = halo (overlap)</text>
+<line x1="330" y1="359" x2="352" y2="359" stroke="#fb7185" stroke-width="3"/>
+<text x="360" y="364" font-family="sans-serif" font-size="13" fill="#fb7185" text-anchor="start" font-weight="400">Induced crop degree</text>
+<text x="865" y="364" font-family="sans-serif" font-size="12" fill="#a1b2c8" text-anchor="end" font-weight="400">Frame index (not independent specimens)</text>
+<text x="32" y="398" font-family="sans-serif" font-size="16" fill="#e5e7eb" text-anchor="start" font-weight="700">Upward shifts / negative-to-positive flips per cut (of 60 frames)</text>
+<text x="42" y="435" font-family="sans-serif" font-size="15" fill="#a1b2c8" text-anchor="start" font-weight="700">X</text>
+<rect x="80" y="414" width="245" height="28" rx="5" fill="#1e293b"/>
+<text x="92" y="433" font-family="sans-serif" font-size="13" fill="#e5e7eb" text-anchor="start" font-weight="400">25% :  60/60   |   42/60</text>
+<rect x="340" y="414" width="245" height="28" rx="5" fill="#1e293b"/>
+<text x="352" y="433" font-family="sans-serif" font-size="13" fill="#e5e7eb" text-anchor="start" font-weight="400">50% :  51/60   |   9/60</text>
+<rect x="600" y="414" width="245" height="28" rx="5" fill="#1e293b"/>
+<text x="612" y="433" font-family="sans-serif" font-size="13" fill="#e5e7eb" text-anchor="start" font-weight="400">75% :  53/60   |   0/60</text>
+<text x="42" y="470" font-family="sans-serif" font-size="15" fill="#a1b2c8" text-anchor="start" font-weight="700">Y</text>
+<rect x="80" y="449" width="245" height="28" rx="5" fill="#1e293b"/>
+<text x="92" y="468" font-family="sans-serif" font-size="13" fill="#e5e7eb" text-anchor="start" font-weight="400">25% :  60/60   |   60/60</text>
+<rect x="340" y="449" width="245" height="28" rx="5" fill="#1e293b"/>
+<text x="352" y="468" font-family="sans-serif" font-size="13" fill="#e5e7eb" text-anchor="start" font-weight="400">50% :  60/60   |   59/60</text>
+<rect x="600" y="449" width="245" height="28" rx="5" fill="#1e293b"/>
+<text x="612" y="468" font-family="sans-serif" font-size="13" fill="#e5e7eb" text-anchor="start" font-weight="400">75% :  60/60   |   26/60</text>
+<text x="42" y="505" font-family="sans-serif" font-size="15" fill="#a1b2c8" text-anchor="start" font-weight="700">Z</text>
+<rect x="80" y="484" width="245" height="28" rx="5" fill="#1e293b"/>
+<text x="92" y="503" font-family="sans-serif" font-size="13" fill="#e5e7eb" text-anchor="start" font-weight="400">25% :  60/60   |   49/60</text>
+<rect x="340" y="484" width="245" height="28" rx="5" fill="#1e293b"/>
+<text x="352" y="503" font-family="sans-serif" font-size="13" fill="#e5e7eb" text-anchor="start" font-weight="400">50% :  58/60   |   7/60</text>
+<rect x="600" y="484" width="245" height="28" rx="5" fill="#1e293b"/>
+<text x="612" y="503" font-family="sans-serif" font-size="13" fill="#e5e7eb" text-anchor="start" font-weight="400">75% :  60/60   |   11/60</text>
+<text x="32" y="544" font-family="sans-serif" font-size="13" fill="#a1b2c8" text-anchor="start" font-weight="400">18 of 540 settings shifted downward; halo exactly restored the source r in every setting.</text>
+</svg>

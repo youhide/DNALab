@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="450" viewBox="0 0 900 450" role="img" aria-labelledby="title"><title id="title">Depth-resolved wing disc boundary context audit</title>
+<rect width="900" height="450" rx="12" fill="#101827"/>
+<text x="32" y="34" font-family="sans-serif" font-size="21" fill="#e2e8f0" text-anchor="start" font-weight="700">DNALab 024 • Depth-resolved wing-disc contacts</text>
+<text x="32" y="57" font-family="sans-serif" font-size="14" fill="#94a3b8" text-anchor="start" font-weight="400">Six distinct discs • three canonical, three separate comparison specimens</text>
+<text x="34" y="88" font-family="sans-serif" font-size="15" fill="#e2e8f0" text-anchor="start" font-weight="700">Apical central-half x (fixed primary in canonical discs)</text>
+<text x="664" y="88" font-family="sans-serif" font-size="15" fill="#e2e8f0" text-anchor="start" font-weight="700">24 cuts per disc</text>
+<line x1="282.0" y1="100" x2="282.0" y2="335" stroke="#263449" stroke-width="1"/>
+<text x="282.0" y="354" font-family="sans-serif" font-size="12" fill="#94a3b8" text-anchor="middle" font-weight="400">-0.2</text>
+<line x1="369.5" y1="100" x2="369.5" y2="335" stroke="#263449" stroke-width="1"/>
+<text x="369.5" y="354" font-family="sans-serif" font-size="12" fill="#94a3b8" text-anchor="middle" font-weight="400">-0.1</text>
+<line x1="457.0" y1="100" x2="457.0" y2="335" stroke="#64748b" stroke-width="1"/>
+<text x="457.0" y="354" font-family="sans-serif" font-size="12" fill="#94a3b8" text-anchor="middle" font-weight="400">+0.0</text>
+<line x1="544.5" y1="100" x2="544.5" y2="335" stroke="#263449" stroke-width="1"/>
+<text x="544.5" y="354" font-family="sans-serif" font-size="12" fill="#94a3b8" text-anchor="middle" font-weight="400">+0.1</text>
+<line x1="632.0" y1="100" x2="632.0" y2="335" stroke="#263449" stroke-width="1"/>
+<text x="632.0" y="354" font-family="sans-serif" font-size="12" fill="#94a3b8" text-anchor="middle" font-weight="400">+0.2</text>
+<text x="36" y="125" font-family="sans-serif" font-size="15" fill="#e2e8f0" text-anchor="start" font-weight="700">wd_1</text>
+<line x1="473.51424615608835" y1="120" x2="588.8187611521791" y2="120" stroke="#94a3b8" stroke-width="2"/>
+<circle cx="473.51424615608835" cy="120" r="6" fill="#7dd3fc"/>
+<circle cx="588.8187611521791" cy="120" r="6" fill="#fb7185"/>
+<text x="664" y="125" font-family="sans-serif" font-size="13" fill="#e2e8f0" text-anchor="start" font-weight="400">16 up | 8 down | 10 flip</text>
+<text x="36" y="165" font-family="sans-serif" font-size="15" fill="#e2e8f0" text-anchor="start" font-weight="700">wd_2</text>
+<line x1="453.4503042596349" y1="160" x2="596.3771464252266" y2="160" stroke="#94a3b8" stroke-width="2"/>
+<circle cx="453.4503042596349" cy="160" r="6" fill="#7dd3fc"/>
+<circle cx="596.3771464252266" cy="160" r="6" fill="#fb7185"/>
+<text x="664" y="165" font-family="sans-serif" font-size="13" fill="#e2e8f0" text-anchor="start" font-weight="400">16 up | 8 down | 12 flip</text>
+<text x="36" y="205" font-family="sans-serif" font-size="15" fill="#e2e8f0" text-anchor="start" font-weight="700">wd_3</text>
+<line x1="395.25103779768415" y1="200" x2="489.79004106776154" y2="200" stroke="#94a3b8" stroke-width="2"/>
+<circle cx="395.25103779768415" cy="200" r="6" fill="#7dd3fc"/>
+<circle cx="489.79004106776154" cy="200" r="6" fill="#fb7185"/>
+<text x="664" y="205" font-family="sans-serif" font-size="13" fill="#e2e8f0" text-anchor="start" font-weight="400">19 up | 5 down | 11 flip</text>
+<text x="36" y="245" font-family="sans-serif" font-size="15" fill="#e2e8f0" text-anchor="start" font-weight="700">wd_1_mbs</text>
+<line x1="402.38480827976105" y1="240" x2="437.6163021868787" y2="240" stroke="#94a3b8" stroke-width="2"/>
+<circle cx="402.38480827976105" cy="240" r="6" fill="#7dd3fc"/>
+<circle cx="437.6163021868787" cy="240" r="6" fill="#fb7185"/>
+<text x="664" y="245" font-family="sans-serif" font-size="13" fill="#e2e8f0" text-anchor="start" font-weight="400">16 up | 8 down | 10 flip</text>
+<text x="36" y="285" font-family="sans-serif" font-size="15" fill="#e2e8f0" text-anchor="start" font-weight="700">wd_2_mbs</text>
+<line x1="615.1761857738986" y1="280" x2="585.7382314934466" y2="280" stroke="#94a3b8" stroke-width="2"/>
+<circle cx="615.1761857738986" cy="280" r="6" fill="#7dd3fc"/>
+<circle cx="585.7382314934466" cy="280" r="6" fill="#fb7185"/>
+<text x="664" y="285" font-family="sans-serif" font-size="13" fill="#e2e8f0" text-anchor="start" font-weight="400">19 up | 5 down | 8 flip</text>
+<text x="36" y="325" font-family="sans-serif" font-size="15" fill="#e2e8f0" text-anchor="start" font-weight="700">wd_3_mbs</text>
+<line x1="535.7386600552207" y1="320" x2="529.1677142419129" y2="320" stroke="#94a3b8" stroke-width="2"/>
+<circle cx="535.7386600552207" cy="320" r="6" fill="#7dd3fc"/>
+<circle cx="529.1677142419129" cy="320" r="6" fill="#fb7185"/>
+<text x="664" y="325" font-family="sans-serif" font-size="13" fill="#e2e8f0" text-anchor="start" font-weight="400">17 up | 7 down | 13 flip</text>
+<line x1="34" y1="375" x2="866" y2="375" stroke="#334155" stroke-width="1"/>
+<text x="34" y="399" font-family="sans-serif" font-size="14" fill="#7dd3fc" text-anchor="start" font-weight="400">● Reference / one-hop halo</text>
+<text x="300" y="399" font-family="sans-serif" font-size="14" fill="#fb7185" text-anchor="start" font-weight="400">● Induced degree</text>
+<text x="866" y="399" font-family="sans-serif" font-size="14" fill="#86efac" text-anchor="end" font-weight="700">144/144 halo exact</text>
+<text x="34" y="427" font-family="sans-serif" font-size="13" fill="#94a3b8" text-anchor="start" font-weight="400">64 sign flips, but only 23 when both magnitudes are ≥ 0.05. Donor IDs not supplied.</text>
+</svg>

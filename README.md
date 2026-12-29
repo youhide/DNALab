@@ -45,6 +45,8 @@ Research notebooks for understanding how living systems protect, regulate and re
 | [025 — Depth-limited contact context](studies/025-depth-context/) | *Drosophila melanogaster* wing discs | Do deeper contacts alter degree correlations on fixed apical edges? | Six discs, 466 cumulative settings; outside-only restoration inadequate, complete incident-depth recovery exact |
 | [026 — Individually identified plant meristems](studies/026-meristem-context/) | *Arabidopsis thaliana* shoot apices | Does the same-edge audit generalize across distinct plants? | Eight WT plants, 40 frames, 240 settings; seven primary sign reversals, bidirectional counterexamples |
 
+**Comparative botany:** [Cannabis sativa source eligibility](notes/cannabis-comparative-botany/) · archived anatomical and general cellular-expression evidence; quantitative contact-network validation pending.
+
 **Research note:** [Boundary-dependent sign reversal in cellular contact-network degree correlations](notes/boundary-degree-context/) · preliminary synthesis of studies 011–013 and 023–026, including spatial and depth-context limits, for review.
 
 ## Purpose

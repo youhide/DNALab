@@ -47,6 +47,7 @@ Research notebooks for understanding how living systems protect, regulate and re
 | [027 — Venus flytrap temporal response context](studies/027-dionaea-response-context/) | *Dionaea muscipula* | How stable are detected transcript sets across two time-matched contrasts? | Two archived tests, 14,703 common targets; 12 shared discoveries at original q ≤ 0.05 |
 | [028 — Sarracenia morphogenesis context](studies/028-sarracenia-morphogenesis-context/) | *Sarracenia purpurea* | Can observed division angles and tissue geometry determine causal order? | 254 published cell observations; six displayed tests; 768 abstract simulations with exact endpoints |
 | [029 — Lizard tail regrowth context](studies/029-lizard-recovery-context/) | *Anolis carolinensis* | Does molecular similarity depend on temporal reference and cell weighting? | Ten archived libraries, 36,510 barcodes; matched-date and day-zero comparisons under four weighting/filter conditions |
+| [030 — Skin recovery in spiny and laboratory mice](studies/030-spiny-mouse-skin-context/) | *Acomys cahirinus* + *Mus musculus* | Is approach toward unwounded tissue similar during differing repair outcomes? | 23 libraries, 14,548 shared features; four distances and leave-one-baseline sensitivity |
 
 **Comparative botany:** [Cannabis sativa source eligibility](notes/cannabis-comparative-botany/) · archived anatomical and general cellular-expression evidence; quantitative contact-network validation pending.
 

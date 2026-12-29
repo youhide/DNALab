@@ -1,0 +1,14 @@
+{
+  "published_figure": {
+    "doi": "10.1038/ncomms7450",
+    "locator": "Figure 3j, page 4, published rounded p-values and displayed n; Figure 3 caption for total cell/section/primordium counts",
+    "transcription_sha256": "48f434d9da275199133d0c8688489f2f22f621b5c63a0835bd1a940388b78183",
+    "source_url": "https://www.nature.com/articles/ncomms7450.pdf",
+    "source_pdf_archived": false
+  },
+  "alternative_model": {
+    "doi": "10.1126/science.aay5433",
+    "locator": "Figure 4 Q-S and accompanying text",
+    "source_url": "https://rico-coen.jic.ac.uk/wp-content/uploads/2022/11/Whitewoods-et-al-2020-ScienceCarnivorous.pdf"
+  }
+}

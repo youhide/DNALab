@@ -1,0 +1,59 @@
+{
+  "published_comparisons": [
+    {
+      "layer": "Adaxial L1",
+      "hollow_cells": 34,
+      "ridge_cells": 3,
+      "reported_p": 0.08,
+      "bh_adjusted": 0.135,
+      "bonferroni": 0.48
+    },
+    {
+      "layer": "Adaxial L2",
+      "hollow_cells": 11,
+      "ridge_cells": 10,
+      "reported_p": 5.7e-06,
+      "bh_adjusted": 3.42e-05,
+      "bonferroni": 3.42e-05
+    },
+    {
+      "layer": "Adaxial L3",
+      "hollow_cells": 8,
+      "ridge_cells": 17,
+      "reported_p": 2.2e-05,
+      "bh_adjusted": 6.6e-05,
+      "bonferroni": 0.000132
+    },
+    {
+      "layer": "Abaxial L1",
+      "hollow_cells": 37,
+      "ridge_cells": 32,
+      "reported_p": 0.79,
+      "bh_adjusted": 0.9,
+      "bonferroni": 1
+    },
+    {
+      "layer": "Abaxial L2",
+      "hollow_cells": 36,
+      "ridge_cells": 22,
+      "reported_p": 0.09,
+      "bh_adjusted": 0.135,
+      "bonferroni": 0.54
+    },
+    {
+      "layer": "Abaxial L3",
+      "hollow_cells": 11,
+      "ridge_cells": 22,
+      "reported_p": 0.9,
+      "bh_adjusted": 0.9,
+      "bonferroni": 1
+    }
+  ],
+  "synthetic": {
+    "synthetic_cases": 768,
+    "exact_cycle_endpoints": 6144,
+    "final_cells_per_case": 256,
+    "intermediate_count_ratio_division_to_growth": 2,
+    "intermediate_mean_area_ratio_growth_to_division": 4
+  }
+}

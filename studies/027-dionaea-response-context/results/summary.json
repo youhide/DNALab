@@ -1,0 +1,105 @@
+{
+  "one_hour": {
+    "tested": 15146,
+    "bh_max_error": 1.8096635301390052e-14,
+    "negative_stat": 1149,
+    "q05": 174
+  },
+  "twentyfour_hour": {
+    "tested": 14861,
+    "bh_max_error": 2.0664026045835726e-14,
+    "negative_stat": 2087,
+    "q05": 151
+  },
+  "common": 14703,
+  "only_tested_1": 443,
+  "only_tested_24": 158,
+  "spearman_p": 0.07788921541374186,
+  "thresholds": [
+    {
+      "q": 0.01,
+      "one_hour": 0,
+      "twentyfour_hour": 30,
+      "both": 0,
+      "only_one": 0,
+      "only_twentyfour": 30,
+      "jaccard": 0.0,
+      "one_hour_sig_untested_other": 0,
+      "twentyfour_hour_sig_untested_other": 7
+    },
+    {
+      "q": 0.025,
+      "one_hour": 43,
+      "twentyfour_hour": 53,
+      "both": 2,
+      "only_one": 41,
+      "only_twentyfour": 51,
+      "jaccard": 0.02127659574468085,
+      "one_hour_sig_untested_other": 0,
+      "twentyfour_hour_sig_untested_other": 9
+    },
+    {
+      "q": 0.05,
+      "one_hour": 174,
+      "twentyfour_hour": 142,
+      "both": 12,
+      "only_one": 162,
+      "only_twentyfour": 130,
+      "jaccard": 0.039473684210526314,
+      "one_hour_sig_untested_other": 0,
+      "twentyfour_hour_sig_untested_other": 9
+    },
+    {
+      "q": 0.1,
+      "one_hour": 811,
+      "twentyfour_hour": 248,
+      "both": 41,
+      "only_one": 770,
+      "only_twentyfour": 207,
+      "jaccard": 0.04027504911591356,
+      "one_hour_sig_untested_other": 9,
+      "twentyfour_hour_sig_untested_other": 10
+    },
+    {
+      "q": 0.2,
+      "one_hour": 2960,
+      "twentyfour_hour": 410,
+      "both": 137,
+      "only_one": 2823,
+      "only_twentyfour": 273,
+      "jaccard": 0.04237550262913702,
+      "one_hour_sig_untested_other": 52,
+      "twentyfour_hour_sig_untested_other": 13
+    }
+  ],
+  "ranks": [
+    {
+      "k": 100,
+      "both": 7,
+      "fraction": 0.07,
+      "boundary_tie_1": false,
+      "boundary_tie_24": false
+    },
+    {
+      "k": 250,
+      "both": 24,
+      "fraction": 0.096,
+      "boundary_tie_1": false,
+      "boundary_tie_24": false
+    },
+    {
+      "k": 500,
+      "both": 60,
+      "fraction": 0.12,
+      "boundary_tie_1": false,
+      "boundary_tie_24": false
+    },
+    {
+      "k": 1000,
+      "both": 141,
+      "fraction": 0.141,
+      "boundary_tie_1": false,
+      "boundary_tie_24": false
+    }
+  ]
+}

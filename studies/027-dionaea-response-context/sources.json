@@ -1,0 +1,14 @@
+[
+  {
+    "name": "SleuthTable_1hr.csv",
+    "url": "https://raw.githubusercontent.com/mellamosummer/2022VenusFlyTrap/50a014f9bfc3e6f34c69cf5767eaa9216eaa6697/Cleaned_Workflow/Results/3_sleuth/PreyVsNoPrey_1hr/DEGcsvs/SleuthTable_1hr.csv",
+    "sha256": "777b31a5880a2357a47441e0a0685c2869750762dff1675b38f5b464ab103c52",
+    "git_blob": "037dc2c4f7784c1858b5e9294c799729a3dc4b2d"
+  },
+  {
+    "name": "SleuthTable_24hr.csv",
+    "url": "https://raw.githubusercontent.com/mellamosummer/2022VenusFlyTrap/50a014f9bfc3e6f34c69cf5767eaa9216eaa6697/Cleaned_Workflow/Results/3_sleuth/PreyVsNoPrey_24hr/DEGcsvs/SleuthTable_24hr.csv",
+    "sha256": "f7fb1d1f2eaaf08377acf7be1313fce068f387534b8ac31fc50267bb1fd18e5e",
+    "git_blob": "d5bc266bc31f50caca302208b664c0d08ad758a9"
+  }
+]

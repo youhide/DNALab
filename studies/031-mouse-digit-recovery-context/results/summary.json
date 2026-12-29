@@ -1,0 +1,205 @@
+{
+  "common_features": 31053,
+  "qc": [
+    {
+      "day": 0,
+      "gsm": "GSM4276219",
+      "features": 31053,
+      "barcodes": 13750,
+      "nonzero": 13750,
+      "strict_retained": 13372,
+      "total_umis": 65390945
+    },
+    {
+      "day": 11,
+      "gsm": "GSM4276220",
+      "features": 31053,
+      "barcodes": 7830,
+      "nonzero": 7830,
+      "strict_retained": 7771,
+      "total_umis": 60094935
+    },
+    {
+      "day": 12,
+      "gsm": "GSM4276221",
+      "features": 31053,
+      "barcodes": 3433,
+      "nonzero": 3433,
+      "strict_retained": 3406,
+      "total_umis": 23849663
+    },
+    {
+      "day": 14,
+      "gsm": "GSM4276222",
+      "features": 31053,
+      "barcodes": 6065,
+      "nonzero": 6065,
+      "strict_retained": 6015,
+      "total_umis": 68767149
+    },
+    {
+      "day": 17,
+      "gsm": "GSM4276223",
+      "features": 31053,
+      "barcodes": 9112,
+      "nonzero": 9112,
+      "strict_retained": 9002,
+      "total_umis": 84608906
+    },
+    {
+      "day": 28,
+      "gsm": "GSM8266873",
+      "features": 31053,
+      "barcodes": 9850,
+      "nonzero": 9850,
+      "strict_retained": 9720,
+      "total_umis": 78649098
+    }
+  ],
+  "distances": [
+    {
+      "day": 0,
+      "method": "summed",
+      "js": 0.0,
+      "hellinger": 0.0
+    },
+    {
+      "day": 11,
+      "method": "summed",
+      "js": 0.16329623041335614,
+      "hellinger": 0.13961791218997702
+    },
+    {
+      "day": 12,
+      "method": "summed",
+      "js": 0.25555076910314933,
+      "hellinger": 0.21727059453525563
+    },
+    {
+      "day": 14,
+      "method": "summed",
+      "js": 0.170251165733752,
+      "hellinger": 0.1450343108355401
+    },
+    {
+      "day": 17,
+      "method": "summed",
+      "js": 0.10686347076296604,
+      "hellinger": 0.08985397883325746
+    },
+    {
+      "day": 28,
+      "method": "summed",
+      "js": 0.1407585801808699,
+      "hellinger": 0.11791059637658076
+    },
+    {
+      "day": 0,
+      "method": "equal_barcode",
+      "js": 0.0,
+      "hellinger": 0.0
+    },
+    {
+      "day": 11,
+      "method": "equal_barcode",
+      "js": 0.1463291119101285,
+      "hellinger": 0.12415149815400935
+    },
+    {
+      "day": 12,
+      "method": "equal_barcode",
+      "js": 0.2547772883735769,
+      "hellinger": 0.21681946334642446
+    },
+    {
+      "day": 14,
+      "method": "equal_barcode",
+      "js": 0.1565402557345733,
+      "hellinger": 0.13224779842150405
+    },
+    {
+      "day": 17,
+      "method": "equal_barcode",
+      "js": 0.10003316625590758,
+      "hellinger": 0.08399559424848523
+    },
+    {
+      "day": 28,
+      "method": "equal_barcode",
+      "js": 0.13278010839226523,
+      "hellinger": 0.11126875643397936
+    },
+    {
+      "day": 0,
+      "method": "strict_summed",
+      "js": 0.0,
+      "hellinger": 0.0
+    },
+    {
+      "day": 11,
+      "method": "strict_summed",
+      "js": 0.16184108573558315,
+      "hellinger": 0.13843118553993392
+    },
+    {
+      "day": 12,
+      "method": "strict_summed",
+      "js": 0.2527946325778041,
+      "hellinger": 0.21491489416680506
+    },
+    {
+      "day": 14,
+      "method": "strict_summed",
+      "js": 0.16787444540991292,
+      "hellinger": 0.1431070831501106
+    },
+    {
+      "day": 17,
+      "method": "strict_summed",
+      "js": 0.1046778048598924,
+      "hellinger": 0.08805187097326639
+    },
+    {
+      "day": 28,
+      "method": "strict_summed",
+      "js": 0.13790976681666572,
+      "hellinger": 0.11552880790394397
+    },
+    {
+      "day": 0,
+      "method": "strict_equal_barcode",
+      "js": 0.0,
+      "hellinger": 0.0
+    },
+    {
+      "day": 11,
+      "method": "strict_equal_barcode",
+      "js": 0.1414008002832395,
+      "hellinger": 0.12003989504652923
+    },
+    {
+      "day": 12,
+      "method": "strict_equal_barcode",
+      "js": 0.2471735982520218,
+      "hellinger": 0.21034441854522126
+    },
+    {
+      "day": 14,
+      "method": "strict_equal_barcode",
+      "js": 0.150015642910976,
+      "hellinger": 0.12689623052361182
+    },
+    {
+      "day": 17,
+      "method": "strict_equal_barcode",
+      "js": 0.09554757477429378,
+      "hellinger": 0.08030211595580802
+    },
+    {
+      "day": 28,
+      "method": "strict_equal_barcode",
+      "js": 0.12628644918338713,
+      "hellinger": 0.10583054451471435
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "files": [
+    {
+      "file": "GSE143888_RAW.tar",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE143nnn/GSE143888/suppl/GSE143888_RAW.tar",
+      "sha256": "c24aad119a53096bcb5e93024ea51b629a18fa50a6238b3b4bd527bc34796a7d"
+    },
+    {
+      "file": "GSE267446_28dpa_BRI348_barcodes.tsv.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE267nnn/GSE267446/suppl/GSE267446_28dpa_BRI348_barcodes.tsv.gz",
+      "sha256": "7e840e7f78cd4c6fe3acd656b301d6cd9102c8d1e4f33c42b3c77678739c713a"
+    },
+    {
+      "file": "GSE267446_28dpa_BRI348_features.tsv.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE267nnn/GSE267446/suppl/GSE267446_28dpa_BRI348_features.tsv.gz",
+      "sha256": "5405ed48f5015077ac1317d91fee3faadc36a8aea3707518f43478e41abae6c4"
+    },
+    {
+      "file": "GSE267446_28dpa_BRI348_matrix.mtx.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE267nnn/GSE267446/suppl/GSE267446_28dpa_BRI348_matrix.mtx.gz",
+      "sha256": "a7d5be5d7fc0a9489bd634a8a1075c1f95560615bdd6b89615e3b7ac9b38ca0b"
+    }
+  ],
+  "samples": [
+    {
+      "day": 0,
+      "gsm": "GSM4276219",
+      "prefix": "GSM4276219_UA_BRI232_",
+      "features": "genes.tsv"
+    },
+    {
+      "day": 11,
+      "gsm": "GSM4276220",
+      "prefix": "GSM4276220_11dpa_BRI230_",
+      "features": "genes.tsv"
+    },
+    {
+      "day": 12,
+      "gsm": "GSM4276221",
+      "prefix": "GSM4276221_12dpa_BRI074_",
+      "features": "genes.tsv"
+    },
+    {
+      "day": 14,
+      "gsm": "GSM4276222",
+      "prefix": "GSM4276222_14dpa_BRI206_",
+      "features": "genes.tsv"
+    },
+    {
+      "day": 17,
+      "gsm": "GSM4276223",
+      "prefix": "GSM4276223_17dpa_BRI231_",
+      "features": "genes.tsv"
+    },
+    {
+      "day": 28,
+      "gsm": "GSM8266873",
+      "prefix": "GSE267446_28dpa_BRI348_",
+      "features": "features.tsv"
+    }
+  ]
+}

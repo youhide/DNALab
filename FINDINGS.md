@@ -44,7 +44,7 @@ A finding may be noteworthy without being novel. Before making any priority clai
 
 **No independent biological replication is claimed by the laboratory to date.** No disease, therapeutic or clinical claim follows from these studies. The strongest current methodological signal is 011–013 and 023–025, with explicit exceptions (including downward shifts), same-edge mathematical controls and external-source consistency checks (not independent biological replication). General network sampling bias is already documented; novelty of the exact tissue implementation has not been established.
 
-A concise, shareable [research note](notes/boundary-degree-context/) consolidates studies 011–013, including counterexamples and the exact estimand distinction. It is not peer-reviewed.
+A concise, shareable [research note](notes/boundary-degree-context/) consolidates studies 011–013 and 023–025, including bidirectional counterexamples, the exact estimand distinction, and the difference between spatial and depth-incomplete adjacency. It is not peer-reviewed.
 
 ## Practice for future studies
 

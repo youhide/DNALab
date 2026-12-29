@@ -44,7 +44,7 @@ Research notebooks for understanding how living systems protect, regulate and re
 | [024 — Wing-disc context across identified specimens](studies/024-wing-disc-context/) | *Drosophila melanogaster* wing discs | Does boundary-context sensitivity persist across source-identified discs? | Three canonical and three comparison discs; 144 repeated cuts; 64 sign flips in both directions; exact halo |
 | [025 — Depth-limited contact context](studies/025-depth-context/) | *Drosophila melanogaster* wing discs | Do deeper contacts alter degree correlations on fixed apical edges? | Six discs, 466 cumulative settings; outside-only restoration inadequate, complete incident-depth recovery exact |
 
-**Research note:** [Boundary-dependent sign reversal in cellular contact-network degree correlations](notes/boundary-degree-context/) · preliminary synthesis of studies 011–013, for review.
+**Research note:** [Boundary-dependent sign reversal in cellular contact-network degree correlations](notes/boundary-degree-context/) · preliminary synthesis of studies 011–013 and 023–025, including spatial and depth-context limits, for review.
 
 ## Purpose
 

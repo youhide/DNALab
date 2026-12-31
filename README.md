@@ -52,6 +52,7 @@ Research notebooks for understanding how living systems protect, regulate and re
 | [032 — Cell-state reprogramming: identifiability](studies/032-state-transition-identifiability/) | Abstract mathematical model | Can repeated state-count snapshots determine individual state changes? | 54,800 feasible two-step tables; exact exhaustive check of 2,025 margin pairs; no biological data |
 | [033 — Nepenthes sex-linked evidence context](studies/033-nepenthes-sex-linked-context/) | *Nepenthes* | Does cross-taxon candidate overlap depend on sequence representation? | 183 short-tag rows, seven transcript records and three assembly prefixes; selected-set comparison |
 | [034 — Skin recovery across expression platforms](studies/034-skin-recovery-platform-audit/) | *Acomys cahirinus* + *Mus musculus* | Does baseline proximity and relative recovery ordering persist in earlier array data? | 33 arrays; both species approach baseline in all 20 settings; ordering depends on metric and feature subset |
+| [035 — Sampling variability in skin recovery distances](studies/035-skin-centroid-sampling/) | *Acomys cahirinus* + *Mus musculus* | Does the estimated centroid approach survive finite-sample dispersion adjustment and library omissions? | 56 archived libraries/arrays, 12 configurations; 86 of 1,130 omission settings reverse the adjusted contrast |
 
 **Comparative botany:** [Cannabis sativa source eligibility](notes/cannabis-comparative-botany/) · archived anatomical and general cellular-expression evidence; quantitative contact-network validation pending.
 

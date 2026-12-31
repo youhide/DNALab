@@ -1,0 +1,746 @@
+{
+  "rows": [
+    {
+      "cohort": "GSE74387",
+      "transform": "RMA",
+      "subset": "all",
+      "species": "Aco",
+      "features": 41345,
+      "n": [
+        5,
+        5,
+        5
+      ],
+      "day7": {
+        "specimen_ms": 0.21897758575935852,
+        "centroid_ms": 0.09014947974168534,
+        "adjusted_ms": 0.023865121523240572,
+        "dispersion": 0.1288281060176732
+      },
+      "day14": {
+        "specimen_ms": 0.18918482395698522,
+        "centroid_ms": 0.07312423666495296,
+        "adjusted_ms": 0.01003175812791842,
+        "dispersion": 0.11606058729203227
+      },
+      "delta": {
+        "specimen_ms": -0.029792761802373308,
+        "centroid_ms": -0.01702524307673238,
+        "adjusted_ms": -0.013833363395322151,
+        "dispersion": -0.012767518725640928
+      },
+      "omission_count": 125,
+      "omissions": {
+        "specimen_ms": {
+          "min": -0.04932817798240355,
+          "max": -0.008881333536409852,
+          "negative": 125,
+          "zero": 0,
+          "positive": 0
+        },
+        "centroid_ms": {
+          "min": -0.030178819897208803,
+          "max": -0.004270329791281877,
+          "negative": 125,
+          "zero": 0,
+          "positive": 0
+        },
+        "adjusted_ms": {
+          "min": -0.029094009344295187,
+          "max": 0.0020403175346948577,
+          "negative": 124,
+          "zero": 0,
+          "positive": 1
+        },
+        "dispersion": {
+          "min": -0.02862683548028322,
+          "max": 0.0066405656143324054,
+          "negative": 110,
+          "zero": 0,
+          "positive": 15
+        }
+      }
+    },
+    {
+      "cohort": "GSE74387",
+      "transform": "RMA",
+      "subset": "all",
+      "species": "Mus",
+      "features": 41345,
+      "n": [
+        6,
+        6,
+        6
+      ],
+      "day7": {
+        "specimen_ms": 0.5235290430662232,
+        "centroid_ms": 0.38220820072347866,
+        "adjusted_ms": 0.3219878091101932,
+        "dispersion": 0.1413208423427445
+      },
+      "day14": {
+        "specimen_ms": 0.4491216319664209,
+        "centroid_ms": 0.3417694355411477,
+        "adjusted_ms": 0.2883427731113565,
+        "dispersion": 0.10735219642527324
+      },
+      "delta": {
+        "specimen_ms": -0.07440741109980226,
+        "centroid_ms": -0.04043876518233097,
+        "adjusted_ms": -0.033645035998836725,
+        "dispersion": -0.03396864591747126
+      },
+      "omission_count": 216,
+      "omissions": {
+        "specimen_ms": {
+          "min": -0.11966530085183746,
+          "max": -0.030188052939812693,
+          "negative": 216,
+          "zero": 0,
+          "positive": 0
+        },
+        "centroid_ms": {
+          "min": -0.07752387896744728,
+          "max": 0.0057070180964635675,
+          "negative": 214,
+          "zero": 0,
+          "positive": 2
+        },
+        "adjusted_ms": {
+          "min": -0.07509893602845363,
+          "max": 0.016326327751448377,
+          "negative": 203,
+          "zero": 0,
+          "positive": 13
+        },
+        "dispersion": {
+          "min": -0.057941279698823844,
+          "max": -0.00595998036700672,
+          "negative": 216,
+          "zero": 0,
+          "positive": 0
+        }
+      }
+    },
+    {
+      "cohort": "GSE74387",
+      "transform": "RMA",
+      "subset": "baseline-high",
+      "species": "Aco",
+      "features": 18142,
+      "n": [
+        5,
+        5,
+        5
+      ],
+      "day7": {
+        "specimen_ms": 0.19419848177294013,
+        "centroid_ms": 0.09004712269393804,
+        "adjusted_ms": 0.03910909580219424,
+        "dispersion": 0.1041513590790021
+      },
+      "day14": {
+        "specimen_ms": 0.15236417509211486,
+        "centroid_ms": 0.06509848286403638,
+        "adjusted_ms": 0.01838187268502348,
+        "dispersion": 0.08726569222807849
+      },
+      "delta": {
+        "specimen_ms": -0.04183430668082527,
+        "centroid_ms": -0.024948639829901656,
+        "adjusted_ms": -0.02072722311717076,
+        "dispersion": -0.016885666850923603
+      },
+      "omission_count": 125,
+      "omissions": {
+        "specimen_ms": {
+          "min": -0.06235243758335765,
+          "max": -0.016670422862681916,
+          "negative": 125,
+          "zero": 0,
+          "positive": 0
+        },
+        "centroid_ms": {
+          "min": -0.04258191900499601,
+          "max": -0.012029182506105976,
+          "negative": 125,
+          "zero": 0,
+          "positive": 0
+        },
+        "adjusted_ms": {
+          "min": -0.038117664106763774,
+          "max": -0.001631776860488085,
+          "negative": 125,
+          "zero": 0,
+          "positive": 0
+        },
+        "dispersion": {
+          "min": -0.032155533047045534,
+          "max": 0.0028218127241012025,
+          "negative": 115,
+          "zero": 0,
+          "positive": 10
+        }
+      }
+    },
+    {
+      "cohort": "GSE74387",
+      "transform": "RMA",
+      "subset": "baseline-high",
+      "species": "Mus",
+      "features": 18142,
+      "n": [
+        6,
+        6,
+        6
+      ],
+      "day7": {
+        "specimen_ms": 0.6130934337108107,
+        "centroid_ms": 0.4710872431518296,
+        "adjusted_ms": 0.41506950231147915,
+        "dispersion": 0.142006190558981
+      },
+      "day14": {
+        "specimen_ms": 0.5298035899097213,
+        "centroid_ms": 0.4449330444474819,
+        "adjusted_ms": 0.4003424326264797,
+        "dispersion": 0.0848705454622394
+      },
+      "delta": {
+        "specimen_ms": -0.08328984380108939,
+        "centroid_ms": -0.02615419870434771,
+        "adjusted_ms": -0.014727069684999428,
+        "dispersion": -0.0571356450967416
+      },
+      "omission_count": 216,
+      "omissions": {
+        "specimen_ms": {
+          "min": -0.1423238485095758,
+          "max": -0.03206410930621151,
+          "negative": 216,
+          "zero": 0,
+          "positive": 0
+        },
+        "centroid_ms": {
+          "min": -0.07137480583546951,
+          "max": 0.031097518443249095,
+          "negative": 183,
+          "zero": 0,
+          "positive": 33
+        },
+        "adjusted_ms": {
+          "min": -0.06404925702352038,
+          "max": 0.046887925380614204,
+          "negative": 151,
+          "zero": 0,
+          "positive": 65
+        },
+        "dispersion": {
+          "min": -0.08051614532537538,
+          "max": -0.023112915332725373,
+          "negative": 216,
+          "zero": 0,
+          "positive": 0
+        }
+      }
+    },
+    {
+      "cohort": "GSE113081",
+      "transform": "logCPM",
+      "subset": "all",
+      "species": "Aco",
+      "features": 14548,
+      "n": [
+        4,
+        4,
+        4
+      ],
+      "day7": {
+        "specimen_ms": 1.5194326601738952,
+        "centroid_ms": 1.4650962160051935,
+        "adjusted_ms": 1.4209714227938113,
+        "dispersion": 0.05433644416870183
+      },
+      "day14": {
+        "specimen_ms": 0.5636257600769908,
+        "centroid_ms": 0.5142070273929331,
+        "adjusted_ms": 0.47172147134309894,
+        "dispersion": 0.049418732684057824
+      },
+      "delta": {
+        "specimen_ms": -0.9558069000969044,
+        "centroid_ms": -0.9508891886122603,
+        "adjusted_ms": -0.9492499514507123,
+        "dispersion": -0.004917711484644004
+      },
+      "omission_count": 64,
+      "omissions": {
+        "specimen_ms": {
+          "min": -1.1378108378593752,
+          "max": -0.8087650816812034,
+          "negative": 64,
+          "zero": 0,
+          "positive": 0
+        },
+        "centroid_ms": {
+          "min": -1.1391419298542187,
+          "max": -0.806389371404808,
+          "negative": 64,
+          "zero": 0,
+          "positive": 0
+        },
+        "adjusted_ms": {
+          "min": -1.13980747585164,
+          "max": -0.8052015162666105,
+          "negative": 64,
+          "zero": 0,
+          "positive": 0
+        },
+        "dispersion": {
+          "min": -0.01785563745125581,
+          "max": 0.010508987370077057,
+          "negative": 44,
+          "zero": 0,
+          "positive": 20
+        }
+      }
+    },
+    {
+      "cohort": "GSE113081",
+      "transform": "logCPM",
+      "subset": "all",
+      "species": "Mus",
+      "features": 14548,
+      "n": [
+        3,
+        4,
+        4
+      ],
+      "day7": {
+        "specimen_ms": 1.3652130516040988,
+        "centroid_ms": 1.2840160415837787,
+        "adjusted_ms": 1.2433006742659025,
+        "dispersion": 0.08119701002031997
+      },
+      "day14": {
+        "specimen_ms": 1.0185417690291951,
+        "centroid_ms": 0.9159987118060198,
+        "adjusted_ms": 0.8681679954205251,
+        "dispersion": 0.1025430572231752
+      },
+      "delta": {
+        "specimen_ms": -0.34667128257490365,
+        "centroid_ms": -0.3680173297777589,
+        "adjusted_ms": -0.3751326788453774,
+        "dispersion": 0.021346047202855226
+      },
+      "omission_count": 48,
+      "omissions": {
+        "specimen_ms": {
+          "min": -0.4613194437127299,
+          "max": -0.25215481021934405,
+          "negative": 48,
+          "zero": 0,
+          "positive": 0
+        },
+        "centroid_ms": {
+          "min": -0.47701727576210384,
+          "max": -0.2525353755987223,
+          "negative": 48,
+          "zero": 0,
+          "positive": 0
+        },
+        "adjusted_ms": {
+          "min": -0.4848661917867906,
+          "max": -0.25272565828841154,
+          "negative": 48,
+          "zero": 0,
+          "positive": 0
+        },
+        "dispersion": {
+          "min": -0.00887820575259482,
+          "max": 0.053612126789196475,
+          "negative": 3,
+          "zero": 0,
+          "positive": 45
+        }
+      }
+    },
+    {
+      "cohort": "GSE113081",
+      "transform": "logCPM",
+      "subset": "baseline-high",
+      "species": "Aco",
+      "features": 6176,
+      "n": [
+        4,
+        4,
+        4
+      ],
+      "day7": {
+        "specimen_ms": 1.3075375754894127,
+        "centroid_ms": 1.2666976458136365,
+        "adjusted_ms": 1.2365241027511658,
+        "dispersion": 0.040839929675776085
+      },
+      "day14": {
+        "specimen_ms": 0.4051738767702004,
+        "centroid_ms": 0.37993992107550145,
+        "adjusted_ms": 0.35496836934005627,
+        "dispersion": 0.025233955694698947
+      },
+      "delta": {
+        "specimen_ms": -0.9023636987192123,
+        "centroid_ms": -0.8867577247381351,
+        "adjusted_ms": -0.8815557334111095,
+        "dispersion": -0.015605973981077138
+      },
+      "omission_count": 64,
+      "omissions": {
+        "specimen_ms": {
+          "min": -1.0637199219897664,
+          "max": -0.7818928658061182,
+          "negative": 64,
+          "zero": 0,
+          "positive": 0
+        },
+        "centroid_ms": {
+          "min": -1.0629556619384148,
+          "max": -0.7702688406469795,
+          "negative": 64,
+          "zero": 0,
+          "positive": 0
+        },
+        "adjusted_ms": {
+          "min": -1.062573531912739,
+          "max": -0.7644568280674102,
+          "negative": 64,
+          "zero": 0,
+          "positive": 0
+        },
+        "dispersion": {
+          "min": -0.026288651771126586,
+          "max": 0.0019306596535962998,
+          "negative": 60,
+          "zero": 0,
+          "positive": 4
+        }
+      }
+    },
+    {
+      "cohort": "GSE113081",
+      "transform": "logCPM",
+      "subset": "baseline-high",
+      "species": "Mus",
+      "features": 6176,
+      "n": [
+        3,
+        4,
+        4
+      ],
+      "day7": {
+        "specimen_ms": 1.1939926298573251,
+        "centroid_ms": 1.123386905225005,
+        "adjusted_ms": 1.092953465159243,
+        "dispersion": 0.07060572463232029
+      },
+      "day14": {
+        "specimen_ms": 1.0148543506493823,
+        "centroid_ms": 0.9132713104886375,
+        "adjusted_ms": 0.8725120985800673,
+        "dispersion": 0.1015830401607449
+      },
+      "delta": {
+        "specimen_ms": -0.17913827920794279,
+        "centroid_ms": -0.21011559473636743,
+        "adjusted_ms": -0.22044136657917568,
+        "dispersion": 0.030977315528424615
+      },
+      "omission_count": 48,
+      "omissions": {
+        "specimen_ms": {
+          "min": -0.35231103892276505,
+          "max": -0.007308111904431369,
+          "negative": 48,
+          "zero": 0,
+          "positive": 0
+        },
+        "centroid_ms": {
+          "min": -0.37188713419773134,
+          "max": -0.04238457663091166,
+          "negative": 48,
+          "zero": 0,
+          "positive": 0
+        },
+        "adjusted_ms": {
+          "min": -0.38167518183521454,
+          "max": -0.0548830067274404,
+          "negative": 48,
+          "zero": 0,
+          "positive": 0
+        },
+        "dispersion": {
+          "min": -0.009839701818355653,
+          "max": 0.08237307092770813,
+          "negative": 9,
+          "zero": 0,
+          "positive": 39
+        }
+      }
+    },
+    {
+      "cohort": "GSE113081",
+      "transform": "median ratio",
+      "subset": "all",
+      "species": "Aco",
+      "features": 14548,
+      "n": [
+        4,
+        4,
+        4
+      ],
+      "day7": {
+        "specimen_ms": 2.113810920468288,
+        "centroid_ms": 2.0288000147282634,
+        "adjusted_ms": 1.961059460471009,
+        "dispersion": 0.08501090574002451
+      },
+      "day14": {
+        "specimen_ms": 0.7536825407806371,
+        "centroid_ms": 0.6815619740027721,
+        "adjusted_ms": 0.6181181993995708,
+        "dispersion": 0.07212056677786499
+      },
+      "delta": {
+        "specimen_ms": -1.3601283796876507,
+        "centroid_ms": -1.3472380407254914,
+        "adjusted_ms": -1.3429412610714382,
+        "dispersion": -0.01289033896215952
+      },
+      "omission_count": 64,
+      "omissions": {
+        "specimen_ms": {
+          "min": -1.6196509942904471,
+          "max": -1.146102053756247,
+          "negative": 64,
+          "zero": 0,
+          "positive": 0
+        },
+        "centroid_ms": {
+          "min": -1.614910256883309,
+          "max": -1.1352977555760275,
+          "negative": 64,
+          "zero": 0,
+          "positive": 0
+        },
+        "adjusted_ms": {
+          "min": -1.6125398881797401,
+          "max": -1.1298956064859178,
+          "negative": 64,
+          "zero": 0,
+          "positive": 0
+        },
+        "dispersion": {
+          "min": -0.029466272537179483,
+          "max": 0.008800704684366292,
+          "negative": 56,
+          "zero": 0,
+          "positive": 8
+        }
+      }
+    },
+    {
+      "cohort": "GSE113081",
+      "transform": "median ratio",
+      "subset": "all",
+      "species": "Mus",
+      "features": 14548,
+      "n": [
+        3,
+        4,
+        4
+      ],
+      "day7": {
+        "specimen_ms": 1.9955101391796402,
+        "centroid_ms": 1.8364276166671256,
+        "adjusted_ms": 1.7562714434179747,
+        "dispersion": 0.15908252251251467
+      },
+      "day14": {
+        "specimen_ms": 1.5594869055549305,
+        "centroid_ms": 1.3670721500370977,
+        "adjusted_ms": 1.2758052324528408,
+        "dispersion": 0.19241475551783266
+      },
+      "delta": {
+        "specimen_ms": -0.4360232336247096,
+        "centroid_ms": -0.4693554666300279,
+        "adjusted_ms": -0.48046621096513387,
+        "dispersion": 0.033332233005317985
+      },
+      "omission_count": 48,
+      "omissions": {
+        "specimen_ms": {
+          "min": -0.630534600671689,
+          "max": -0.2726006513469399,
+          "negative": 48,
+          "zero": 0,
+          "positive": 0
+        },
+        "centroid_ms": {
+          "min": -0.6494364783315751,
+          "max": -0.2993877408148964,
+          "negative": 48,
+          "zero": 0,
+          "positive": 0
+        },
+        "adjusted_ms": {
+          "min": -0.658887417161518,
+          "max": -0.2959244495247242,
+          "negative": 48,
+          "zero": 0,
+          "positive": 0
+        },
+        "dispersion": {
+          "min": -0.01579934640322997,
+          "max": 0.09169988881926017,
+          "negative": 6,
+          "zero": 0,
+          "positive": 42
+        }
+      }
+    },
+    {
+      "cohort": "GSE113081",
+      "transform": "median ratio",
+      "subset": "baseline-high",
+      "species": "Aco",
+      "features": 6177,
+      "n": [
+        4,
+        4,
+        4
+      ],
+      "day7": {
+        "specimen_ms": 1.402498399112797,
+        "centroid_ms": 1.3557924431732629,
+        "adjusted_ms": 1.3233451299847407,
+        "dispersion": 0.046705955939534055
+      },
+      "day14": {
+        "specimen_ms": 0.4089321366883805,
+        "centroid_ms": 0.38304343307441974,
+        "adjusted_ms": 0.35753520399442196,
+        "dispersion": 0.02588870361396073
+      },
+      "delta": {
+        "specimen_ms": -0.9935662624244166,
+        "centroid_ms": -0.9727490100988432,
+        "adjusted_ms": -0.9658099259903188,
+        "dispersion": -0.020817252325573327
+      },
+      "omission_count": 64,
+      "omissions": {
+        "specimen_ms": {
+          "min": -1.1760714072696987,
+          "max": -0.8744104791636664,
+          "negative": 64,
+          "zero": 0,
+          "positive": 0
+        },
+        "centroid_ms": {
+          "min": -1.1735065835442746,
+          "max": -0.8570384453886462,
+          "negative": 64,
+          "zero": 0,
+          "positive": 0
+        },
+        "adjusted_ms": {
+          "min": -1.1722241716815627,
+          "max": -0.8483524285011359,
+          "negative": 64,
+          "zero": 0,
+          "positive": 0
+        },
+        "dispersion": {
+          "min": -0.03245718067036052,
+          "max": -5.198737393246472e-05,
+          "negative": 64,
+          "zero": 0,
+          "positive": 0
+        }
+      }
+    },
+    {
+      "cohort": "GSE113081",
+      "transform": "median ratio",
+      "subset": "baseline-high",
+      "species": "Mus",
+      "features": 6177,
+      "n": [
+        3,
+        4,
+        4
+      ],
+      "day7": {
+        "specimen_ms": 1.2693938954384791,
+        "centroid_ms": 1.1751504123603445,
+        "adjusted_ms": 1.1372774295345476,
+        "dispersion": 0.09424348307813482
+      },
+      "day14": {
+        "specimen_ms": 1.1331745103278859,
+        "centroid_ms": 0.9883765009382137,
+        "adjusted_ms": 0.9336520093419045,
+        "dispersion": 0.14479800938967222
+      },
+      "delta": {
+        "specimen_ms": -0.13621938511059328,
+        "centroid_ms": -0.18677391142213073,
+        "adjusted_ms": -0.20362542019264307,
+        "dispersion": 0.050554526311537396
+      },
+      "omission_count": 48,
+      "omissions": {
+        "specimen_ms": {
+          "min": -0.3798110920370946,
+          "max": 0.13086898563261395,
+          "negative": 39,
+          "zero": 0,
+          "positive": 9
+        },
+        "centroid_ms": {
+          "min": -0.40989059651165216,
+          "max": 0.06831883669285155,
+          "negative": 42,
+          "zero": 0,
+          "positive": 6
+        },
+        "adjusted_ms": {
+          "min": -0.42493034874893076,
+          "max": 0.037043762222970456,
+          "negative": 41,
+          "zero": 0,
+          "positive": 7
+        },
+        "dispersion": {
+          "min": -0.005307374414475277,
+          "max": 0.1244651909899133,
+          "negative": 6,
+          "zero": 0,
+          "positive": 42
+        }
+      }
+    }
+  ],
+  "data_sources": [
+    {
+      "accession": "GSE74387",
+      "sha256": "fddb2ea279e3850d3a9ce98a1ad42f3bcf6a6f26de00a6478f20709b10e675a9"
+    },
+    {
+      "accession": "GSE113081",
+      "sha256": "d304662f95631713a3bc11eec6e7743609133eb2c9e494b7a16474b858d94751"
+    }
+  ]
+}

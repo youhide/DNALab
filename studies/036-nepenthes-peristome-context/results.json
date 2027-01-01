@@ -1,0 +1,673 @@
+{
+  "archive_sha256": "f2b004aa747e89113e3d7c6d8a621acb1f7dbb86648b5661737d1638fc5a1f88",
+  "worksheet_rows": 599,
+  "literal": {
+    "length": {
+      "n": 451,
+      "groups": 7,
+      "residual_df": 444,
+      "f": 306.86137807186566,
+      "adjacent_tukey": [
+        {
+          "from": "proto peristome",
+          "to": "radial alignment",
+          "p": 0.0001653957056056976
+        },
+        {
+          "from": "radial alignment",
+          "to": "papillate cells",
+          "p": 1.5388160514717697e-06
+        },
+        {
+          "from": "papillate cells",
+          "to": "sharks' teeth",
+          "p": 0.9990753526368322
+        },
+        {
+          "from": "sharks' teeth",
+          "to": "early elongation",
+          "p": 0.0
+        },
+        {
+          "from": "early elongation",
+          "to": "late elongation",
+          "p": 0.0
+        },
+        {
+          "from": "late elongation",
+          "to": "fully formed (mature)",
+          "p": 0.0
+        }
+      ],
+      "stage_summary": {
+        "proto peristome": {
+          "n": 51,
+          "mean": 7.022725490196077,
+          "se": 0.24207902303761916,
+          "median": 7.067,
+          "min": 2.93,
+          "max": 12.221
+        },
+        "radial alignment": {
+          "n": 50,
+          "mean": 11.894399999999997,
+          "se": 0.5144379235076445,
+          "median": 11.238,
+          "min": 6.527,
+          "max": 24.161
+        },
+        "papillate cells": {
+          "n": 50,
+          "mean": 5.95692,
+          "se": 0.13816696152533303,
+          "median": 5.7215,
+          "min": 4.437,
+          "max": 8.227
+        },
+        "sharks' teeth": {
+          "n": 50,
+          "mean": 6.4789200000000005,
+          "se": 0.17055580651122343,
+          "median": 6.321999999999999,
+          "min": 3.923,
+          "max": 9.603
+        },
+        "early elongation": {
+          "n": 100,
+          "mean": 14.298839999999998,
+          "se": 0.4315123940352822,
+          "median": 13.369,
+          "min": 7.241,
+          "max": 24.903
+        },
+        "late elongation": {
+          "n": 100,
+          "mean": 27.768870000000003,
+          "se": 0.7036359918460767,
+          "median": 25.895,
+          "min": 15.103,
+          "max": 52.72
+        },
+        "fully formed (mature)": {
+          "n": 50,
+          "mean": 38.83172,
+          "se": 1.484710611819347,
+          "median": 35.816500000000005,
+          "min": 20.325,
+          "max": 71.806
+        }
+      }
+    },
+    "width": {
+      "n": 451,
+      "groups": 7,
+      "residual_df": 444,
+      "f": 350.9297454492094,
+      "adjacent_tukey": [
+        {
+          "from": "proto peristome",
+          "to": "radial alignment",
+          "p": 0.9999999994649962
+        },
+        {
+          "from": "radial alignment",
+          "to": "papillate cells",
+          "p": 0.11336281112762492
+        },
+        {
+          "from": "papillate cells",
+          "to": "sharks' teeth",
+          "p": 0.04795150059741138
+        },
+        {
+          "from": "sharks' teeth",
+          "to": "early elongation",
+          "p": 0.8782093386547405
+        },
+        {
+          "from": "early elongation",
+          "to": "late elongation",
+          "p": 0.0
+        },
+        {
+          "from": "late elongation",
+          "to": "fully formed (mature)",
+          "p": 0.0
+        }
+      ],
+      "stage_summary": {
+        "proto peristome": {
+          "n": 51,
+          "mean": 6.076705882352942,
+          "se": 0.2377694175392517,
+          "median": 5.861,
+          "min": 3.302,
+          "max": 12.455
+        },
+        "radial alignment": {
+          "n": 50,
+          "mean": 6.11084,
+          "se": 0.16298232622350342,
+          "median": 6.0735,
+          "min": 3.97,
+          "max": 8.789
+        },
+        "papillate cells": {
+          "n": 50,
+          "mean": 8.23348,
+          "se": 0.20606356903060924,
+          "median": 7.67,
+          "min": 6.39,
+          "max": 11.713
+        },
+        "sharks' teeth": {
+          "n": 50,
+          "mean": 10.616159999999997,
+          "se": 0.15780903561725793,
+          "median": 10.655,
+          "min": 8.074,
+          "max": 12.471
+        },
+        "early elongation": {
+          "n": 100,
+          "mean": 11.475610000000001,
+          "se": 0.2991976850282479,
+          "median": 11.6055,
+          "min": 5.616,
+          "max": 17.485
+        },
+        "late elongation": {
+          "n": 100,
+          "mean": 24.63817,
+          "se": 0.696867493463036,
+          "median": 23.3005,
+          "min": 13.699,
+          "max": 43.66
+        },
+        "fully formed (mature)": {
+          "n": 50,
+          "mean": 30.457219999999996,
+          "se": 0.6527695022700414,
+          "median": 30.59,
+          "min": 19.697,
+          "max": 38.172
+        }
+      }
+    },
+    "thickness": {
+      "n": 148,
+      "groups": 6,
+      "residual_df": 142,
+      "f": 44.47966551244036,
+      "adjacent_tukey": [
+        {
+          "from": "radial alignment",
+          "to": "papillate cells",
+          "p": 0.3974260246134407
+        },
+        {
+          "from": "papillate cells",
+          "to": "sharks' teeth",
+          "p": 0.004124795913152957
+        },
+        {
+          "from": "sharks' teeth",
+          "to": "early elongation",
+          "p": 1.1705791891358786e-10
+        },
+        {
+          "from": "early elongation",
+          "to": "late elongation",
+          "p": 0.993546301336089
+        },
+        {
+          "from": "late elongation",
+          "to": "fully formed (mature)",
+          "p": 2.3901104651002925e-08
+        }
+      ],
+      "stage_summary": {
+        "proto peristome": {
+          "n": 0,
+          "mean": null,
+          "se": null,
+          "median": null,
+          "min": null,
+          "max": null
+        },
+        "radial alignment": {
+          "n": 38,
+          "mean": 11.314105263157895,
+          "se": 0.14499970466185494,
+          "median": 11.2095,
+          "min": 9.277,
+          "max": 12.833
+        },
+        "papillate cells": {
+          "n": 24,
+          "mean": 13.067333333333332,
+          "se": 0.31513502780362623,
+          "median": 13.076,
+          "min": 10.624,
+          "max": 15.221
+        },
+        "sharks' teeth": {
+          "n": 26,
+          "mean": 9.39176923076923,
+          "se": 1.2000713880146303,
+          "median": 12.48,
+          "min": 2.478,
+          "max": 17.078
+        },
+        "early elongation": {
+          "n": 27,
+          "mean": 16.591185185185186,
+          "se": 0.761279879043557,
+          "median": 17.372,
+          "min": 11.111,
+          "max": 25.094
+        },
+        "late elongation": {
+          "n": 16,
+          "mean": 15.97425,
+          "se": 0.8382071019940915,
+          "median": 16.080000000000002,
+          "min": 10.274,
+          "max": 21.856
+        },
+        "fully formed (mature)": {
+          "n": 17,
+          "mean": 23.869352941176473,
+          "se": 0.7550279257650813,
+          "median": 23.487,
+          "min": 18.376,
+          "max": 32.204
+        }
+      }
+    }
+  },
+  "alternatives": {
+    "relabel": {
+      "n": 148,
+      "groups": 7,
+      "residual_df": 141,
+      "f": 36.88040561473907,
+      "adjacent_tukey": [
+        {
+          "from": "proto peristome",
+          "to": "radial alignment",
+          "p": 0.9995721752220732
+        },
+        {
+          "from": "radial alignment",
+          "to": "papillate cells",
+          "p": 0.5445083178640261
+        },
+        {
+          "from": "papillate cells",
+          "to": "sharks' teeth",
+          "p": 0.005846409038938516
+        },
+        {
+          "from": "sharks' teeth",
+          "to": "early elongation",
+          "p": 1.8914159127803032e-10
+        },
+        {
+          "from": "early elongation",
+          "to": "late elongation",
+          "p": 0.9978737016788701
+        },
+        {
+          "from": "late elongation",
+          "to": "fully formed (mature)",
+          "p": 3.7372256067591536e-08
+        }
+      ],
+      "stage_summary": {
+        "proto peristome": {
+          "n": 21,
+          "mean": 11.529428571428571,
+          "se": 0.1948584904296372,
+          "median": 11.579,
+          "min": 9.577,
+          "max": 12.833
+        },
+        "radial alignment": {
+          "n": 17,
+          "mean": 11.048117647058822,
+          "se": 0.20505840061884778,
+          "median": 11.186,
+          "min": 9.277,
+          "max": 12.273
+        },
+        "papillate cells": {
+          "n": 24,
+          "mean": 13.067333333333332,
+          "se": 0.31513502780362623,
+          "median": 13.076,
+          "min": 10.624,
+          "max": 15.221
+        },
+        "sharks' teeth": {
+          "n": 26,
+          "mean": 9.39176923076923,
+          "se": 1.2000713880146303,
+          "median": 12.48,
+          "min": 2.478,
+          "max": 17.078
+        },
+        "early elongation": {
+          "n": 27,
+          "mean": 16.591185185185186,
+          "se": 0.761279879043557,
+          "median": 17.372,
+          "min": 11.111,
+          "max": 25.094
+        },
+        "late elongation": {
+          "n": 16,
+          "mean": 15.97425,
+          "se": 0.8382071019940915,
+          "median": 16.080000000000002,
+          "min": 10.274,
+          "max": 21.856
+        },
+        "fully formed (mature)": {
+          "n": 17,
+          "mean": 23.869352941176473,
+          "se": 0.7550279257650813,
+          "median": 23.487,
+          "min": 18.376,
+          "max": 32.204
+        }
+      }
+    },
+    "omit": {
+      "n": 136,
+      "groups": 6,
+      "residual_df": 130,
+      "f": 62.51749884133248,
+      "adjacent_tukey": [
+        {
+          "from": "radial alignment",
+          "to": "papillate cells",
+          "p": 0.09447959180259446
+        },
+        {
+          "from": "papillate cells",
+          "to": "sharks' teeth",
+          "p": 0.2954165353648722
+        },
+        {
+          "from": "sharks' teeth",
+          "to": "early elongation",
+          "p": 0.31279723876677656
+        },
+        {
+          "from": "early elongation",
+          "to": "late elongation",
+          "p": 0.9723050139459841
+        },
+        {
+          "from": "late elongation",
+          "to": "fully formed (mature)",
+          "p": 4.107825191113079e-14
+        }
+      ],
+      "stage_summary": {
+        "proto peristome": {
+          "n": 0,
+          "mean": null,
+          "se": null,
+          "median": null,
+          "min": null,
+          "max": null
+        },
+        "radial alignment": {
+          "n": 38,
+          "mean": 11.314105263157895,
+          "se": 0.14499970466185494,
+          "median": 11.2095,
+          "min": 9.277,
+          "max": 12.833
+        },
+        "papillate cells": {
+          "n": 24,
+          "mean": 13.067333333333332,
+          "se": 0.31513502780362623,
+          "median": 13.076,
+          "min": 10.624,
+          "max": 15.221
+        },
+        "sharks' teeth": {
+          "n": 14,
+          "mean": 14.861642857142856,
+          "se": 0.3834921035498467,
+          "median": 14.962,
+          "min": 12.303,
+          "max": 17.078
+        },
+        "early elongation": {
+          "n": 27,
+          "mean": 16.591185185185186,
+          "se": 0.761279879043557,
+          "median": 17.372,
+          "min": 11.111,
+          "max": 25.094
+        },
+        "late elongation": {
+          "n": 16,
+          "mean": 15.97425,
+          "se": 0.8382071019940915,
+          "median": 16.080000000000002,
+          "min": 10.274,
+          "max": 21.856
+        },
+        "fully formed (mature)": {
+          "n": 17,
+          "mean": 23.869352941176473,
+          "se": 0.7550279257650813,
+          "median": 23.487,
+          "min": 18.376,
+          "max": 32.204
+        }
+      }
+    },
+    "reconstructed": {
+      "n": 136,
+      "groups": 7,
+      "residual_df": 129,
+      "f": 51.88692645866523,
+      "adjacent_tukey": [
+        {
+          "from": "proto peristome",
+          "to": "radial alignment",
+          "p": 0.9973234394757851
+        },
+        {
+          "from": "radial alignment",
+          "to": "papillate cells",
+          "p": 0.16909900702020986
+        },
+        {
+          "from": "papillate cells",
+          "to": "sharks' teeth",
+          "p": 0.36394825712926704
+        },
+        {
+          "from": "sharks' teeth",
+          "to": "early elongation",
+          "p": 0.3836211610646474
+        },
+        {
+          "from": "early elongation",
+          "to": "late elongation",
+          "p": 0.9876797149499035
+        },
+        {
+          "from": "late elongation",
+          "to": "fully formed (mature)",
+          "p": 9.414691248821327e-14
+        }
+      ],
+      "stage_summary": {
+        "proto peristome": {
+          "n": 21,
+          "mean": 11.529428571428571,
+          "se": 0.1948584904296372,
+          "median": 11.579,
+          "min": 9.577,
+          "max": 12.833
+        },
+        "radial alignment": {
+          "n": 17,
+          "mean": 11.048117647058822,
+          "se": 0.20505840061884778,
+          "median": 11.186,
+          "min": 9.277,
+          "max": 12.273
+        },
+        "papillate cells": {
+          "n": 24,
+          "mean": 13.067333333333332,
+          "se": 0.31513502780362623,
+          "median": 13.076,
+          "min": 10.624,
+          "max": 15.221
+        },
+        "sharks' teeth": {
+          "n": 14,
+          "mean": 14.861642857142856,
+          "se": 0.3834921035498467,
+          "median": 14.962,
+          "min": 12.303,
+          "max": 17.078
+        },
+        "early elongation": {
+          "n": 27,
+          "mean": 16.591185185185186,
+          "se": 0.761279879043557,
+          "median": 17.372,
+          "min": 11.111,
+          "max": 25.094
+        },
+        "late elongation": {
+          "n": 16,
+          "mean": 15.97425,
+          "se": 0.8382071019940915,
+          "median": 16.080000000000002,
+          "min": 10.274,
+          "max": 21.856
+        },
+        "fully formed (mature)": {
+          "n": 17,
+          "mean": 23.869352941176473,
+          "se": 0.7550279257650813,
+          "median": 23.487,
+          "min": 18.376,
+          "max": 32.204
+        }
+      }
+    }
+  },
+  "row_pairs": {
+    "proto peristome": {
+      "n": 51,
+      "radial_longer_count": 37,
+      "equal_count": 1,
+      "mean_row_ratio": 1.2671149202331418,
+      "median_row_ratio": 1.191385694796336,
+      "ratio_of_means": 1.1556796768114814,
+      "mean_row_product": 41.47531092156862,
+      "product_of_means": 42.67503729642447,
+      "row_correlation": -0.41686847186233195
+    },
+    "radial alignment": {
+      "n": 50,
+      "radial_longer_count": 49,
+      "equal_count": 0,
+      "mean_row_ratio": 2.026400049359557,
+      "median_row_ratio": 1.8824506021126126,
+      "ratio_of_means": 1.9464427149131704,
+      "mean_row_product": 72.46323308,
+      "product_of_means": 72.68477529599998,
+      "row_correlation": -0.05392459931164216
+    },
+    "papillate cells": {
+      "n": 50,
+      "radial_longer_count": 4,
+      "equal_count": 0,
+      "mean_row_ratio": 0.741444470024997,
+      "median_row_ratio": 0.7531350509619686,
+      "ratio_of_means": 0.7234996623541929,
+      "mean_row_product": 49.18236831999999,
+      "product_of_means": 49.046181681600004,
+      "row_correlation": 0.09761869451788281
+    },
+    "sharks' teeth": {
+      "n": 50,
+      "radial_longer_count": 1,
+      "equal_count": 0,
+      "mean_row_ratio": 0.6207375457023406,
+      "median_row_ratio": 0.6031114012352647,
+      "ratio_of_means": 0.6102884658859703,
+      "mean_row_product": 68.45804012,
+      "product_of_means": 68.78125134719998,
+      "row_correlation": -0.24507103388129525
+    },
+    "early elongation": {
+      "n": 100,
+      "radial_longer_count": 77,
+      "equal_count": 1,
+      "mean_row_ratio": 1.2784251267397146,
+      "median_row_ratio": 1.2288169049185493,
+      "ratio_of_means": 1.2460200372790637,
+      "mean_row_product": 172.88765827,
+      "product_of_means": 164.08791129239992,
+      "row_correlation": 0.6884675690066396
+    },
+    "late elongation": {
+      "n": 100,
+      "radial_longer_count": 75,
+      "equal_count": 0,
+      "mean_row_ratio": 1.1759066457807632,
+      "median_row_ratio": 1.1392439896778934,
+      "ratio_of_means": 1.1270670670751928,
+      "mean_row_product": 709.3976101399999,
+      "product_of_means": 684.1741397679,
+      "row_correlation": 0.5196026908986127
+    },
+    "fully formed (mature)": {
+      "n": 50,
+      "radial_longer_count": 39,
+      "equal_count": 0,
+      "mean_row_ratio": 1.301610111715533,
+      "median_row_ratio": 1.2421659001684744,
+      "ratio_of_means": 1.2749594349057465,
+      "mean_row_product": 1188.1067465,
+      "product_of_means": 1182.7062390184,
+      "row_correlation": 0.11371999283663724
+    }
+  },
+  "source_table_2": {
+    "F": {
+      "length": 306.9,
+      "width": 350.9,
+      "thickness": 51.89
+    },
+    "residual_df": {
+      "length": 444,
+      "width": 444,
+      "thickness": 129
+    },
+    "adjacent_thickness_tukey": [
+      0.997,
+      0.169,
+      0.364,
+      0.384,
+      0.988,
+      null
+    ]
+  }
+}

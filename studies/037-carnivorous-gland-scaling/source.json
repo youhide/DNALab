@@ -1,0 +1,15 @@
+{
+  "citation": "Ivesic C, Krammer S, Koller-Peroutka M, Laarouchi A, Gruber D, Lang I, Lichtscheidl IK, Adlassnig W. Quantification of Protein Uptake by Endocytosis in Carnivorous Nepenthales. Plants 2023;12(2):341.",
+  "doi": "10.3390/plants12020341",
+  "pmcid": "PMC9863405",
+  "license": "CC BY 4.0 (source article; original XML not redistributed)",
+  "download": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9863405/fullTextXML",
+  "retrieved_utc_date": "2027-01-02",
+  "bytes": 130391,
+  "sha256": "fa117bba9a80a1c8171bb7de586d5a45fced8b078a84b5c592d6616c7ed6d7dd",
+  "source_tables": ["plants-12-00341-t001", "plants-12-00341-t002"],
+  "publisher": "https://www.mdpi.com/2223-7747/12/2/341",
+  "pdf_cross_check": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9863405/pdf/#page=6",
+  "data_scope": "Public printed aggregate anatomical counts and nested observed-volume/marker-mass summaries, no specimen-level records or raw data. No re-estimation of nutrient uptake.",
+  "novelty_search": "DOI + correction/erratum; title + 1940 + 5517 + Drosophyllum. No specific correction located; not a comprehensive priority claim."
+}

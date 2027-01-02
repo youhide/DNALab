@@ -54,10 +54,11 @@ Research notebooks for understanding how living systems protect, regulate and re
 | [034 — Skin recovery across expression platforms](studies/034-skin-recovery-platform-audit/) | *Acomys cahirinus* + *Mus musculus* | Does baseline proximity and relative recovery ordering persist in earlier array data? | 33 arrays; both species approach baseline in all 20 settings; ordering depends on metric and feature subset |
 | [035 — Sampling variability in skin recovery distances](studies/035-skin-centroid-sampling/) | *Acomys cahirinus* + *Mus musculus* | Does the estimated centroid approach survive finite-sample dispersion adjustment and library omissions? | 56 archived libraries/arrays, 12 configurations; 86 of 1,130 omission settings reverse the adjusted contrast |
 | [036 — Nepenthes peristome measurement context](studies/036-nepenthes-peristome-context/) | *Nepenthes × hookeriana* | Does the deposited worksheet reproduce the reported dimension statistics? | 599 worksheet rows; literal length/width match; post-hoc thickness regrouping reproduces reported F, df and all six adjacent Tukey comparisons |
+| [037 — Carnivorous-plant gland scaling context](studies/037-carnivorous-gland-scaling/) | *Drosophyllum*, *Drosera*, *Dionaea*, *Nepenthes* | Are nested published scaling factors consistent with anatomical column labels? | Six published aggregate columns; 32/48 literal overlaps vs 48/48 under a crossed-factor sensitivity; one combined-count exception |
 
 **Comparative botany:** [Cannabis sativa source eligibility](notes/cannabis-comparative-botany/) · archived anatomical and general cellular-expression evidence; quantitative contact-network validation pending.
 
-**Comparative carnivorous plants:** [Nepenthes, Dionaea, Drosera and Sarracenia source registry](notes/carnivorous-plant-biology/) · specimen and tissue context; response, morphology, sex-linked and measurement-context audits in 027–028, 033 and 036.
+**Comparative carnivorous plants:** [Nepenthes, Dionaea, Drosera and Sarracenia source registry](notes/carnivorous-plant-biology/) · specimen and tissue context; response, morphology, sex-linked, measurement-context and cross-gland scaling audits in 027–028, 033 and 036–037.
 
 **Research note:** [Boundary-dependent sign reversal in cellular contact-network degree correlations](notes/boundary-degree-context/) · preliminary synthesis of studies 011–013 and 023–026, including spatial and depth-context limits, for review.
 

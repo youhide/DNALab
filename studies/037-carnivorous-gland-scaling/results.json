@@ -1,0 +1,874 @@
+{
+  "title": "Printed constant-multiplier consistency audit",
+  "source_sha256": "fa117bba9a80a1c8171bb7de586d5a45fced8b078a84b5c592d6616c7ed6d7dd",
+  "columns": [
+    {
+      "label": "Drosophyllum lusitanicum | sessile",
+      "combined_intervals": {
+        "cell_to_gland": [
+          172.928039702,
+          173.840399002
+        ],
+        "gland_to_zone": [
+          21.381293932,
+          21.387717033
+        ]
+      },
+      "metric_intervals": {
+        "cell_to_gland": {
+          "volume mean": [
+            172.4,
+            174.035874439
+          ],
+          "volume SD": [
+            172.928039702,
+            173.840399002
+          ],
+          "marker mass mean": [
+            81.666666667,
+            247.0
+          ],
+          "marker mass SD": [
+            153.666666667,
+            463.0
+          ]
+        },
+        "gland_to_zone": {
+          "volume mean": [
+            21.380314352,
+            21.391853571
+          ],
+          "volume SD": [
+            21.381293932,
+            21.387717033
+          ],
+          "marker mass mean": [
+            21.255060729,
+            21.510204082
+          ],
+          "marker mass SD": [
+            21.360691145,
+            21.496746204
+          ]
+        }
+      },
+      "declared_count_means": [
+        46,
+        41
+      ],
+      "total_interval": [
+        3698.486352357,
+        3716.982543641
+      ]
+    },
+    {
+      "label": "Drosophyllum lusitanicum | stalked",
+      "combined_intervals": {
+        "cell_to_gland": [
+          46.11492817,
+          46.13830452
+        ],
+        "gland_to_zone": [
+          40.992054535,
+          40.995846314
+        ]
+      },
+      "metric_intervals": {
+        "cell_to_gland": {
+          "volume mean": [
+            46.105307146,
+            46.152237558
+          ],
+          "volume SD": [
+            46.11492817,
+            46.13830452
+          ],
+          "marker mass mean": [
+            40.066666667,
+            46.384615385
+          ],
+          "marker mass SD": [
+            44.04,
+            47.956521739
+          ]
+        },
+        "gland_to_zone": {
+          "volume mean": [
+            40.989306751,
+            40.996918336
+          ],
+          "volume SD": [
+            40.992054535,
+            40.995846314
+          ],
+          "marker mass mean": [
+            40.945273632,
+            41.114808652
+          ],
+          "marker mass SD": [
+            40.915684497,
+            41.008174387
+          ]
+        }
+      },
+      "declared_count_means": [
+        174,
+        21
+      ],
+      "total_interval": [
+        1890.516343952,
+        1891.308060821
+      ]
+    },
+    {
+      "label": "Drosera capensis | stalked",
+      "combined_intervals": {
+        "cell_to_gland": [
+          207.962466488,
+          208.568507157
+        ],
+        "gland_to_zone": [
+          224.752132562,
+          224.777878513
+        ]
+      },
+      "metric_intervals": {
+        "cell_to_gland": {
+          "volume mean": [
+            207.962466488,
+            209.137466307
+          ],
+          "volume SD": [
+            207.678207739,
+            208.568507157
+          ],
+          "marker mass mean": [
+            159.4,
+            266.333333333
+          ],
+          "marker mass SD": [
+            157.571428571,
+            221.0
+          ]
+        },
+        "gland_to_zone": {
+          "volume mean": [
+            224.752029901,
+            224.810235916
+          ],
+          "volume SD": [
+            224.752132562,
+            224.796410709
+          ],
+          "marker mass mean": [
+            224.493116395,
+            225.081555834
+          ],
+          "marker mass SD": [
+            224.352941176,
+            224.777878513
+          ]
+        }
+      },
+      "declared_count_means": [
+        208,
+        225
+      ],
+      "total_interval": [
+        46752.037533512,
+        46876.257668712
+      ]
+    },
+    {
+      "label": "Drosera roseana | stalked",
+      "combined_intervals": {
+        "cell_to_gland": [
+          35.375854214,
+          35.558194774
+        ],
+        "gland_to_zone": [
+          107.3500334,
+          107.413393432
+        ]
+      },
+      "metric_intervals": {
+        "cell_to_gland": {
+          "volume mean": [
+            35.342789598,
+            35.558194774
+          ],
+          "volume SD": [
+            35.375854214,
+            35.583524027
+          ],
+          "marker mass mean": [
+            23.4,
+            39.666666667
+          ],
+          "marker mass SD": [
+            25.0,
+            42.333333333
+          ]
+        },
+        "gland_to_zone": {
+          "volume mean": [
+            107.3500334,
+            107.494983278
+          ],
+          "volume SD": [
+            107.273954984,
+            107.413393432
+          ],
+          "marker mass mean": [
+            106.134453782,
+            108.11965812
+          ],
+          "marker mass SD": [
+            107.322834646,
+            109.2
+          ]
+        }
+      },
+      "declared_count_means": [
+        36,
+        107
+      ],
+      "total_interval": [
+        3799.79498861,
+        3817.220902613
+      ]
+    },
+    {
+      "label": "Dionaea muscipula | sessile",
+      "combined_intervals": {
+        "cell_to_gland": [
+          24.40237565,
+          24.453531599
+        ],
+        "gland_to_zone": [
+          5211.950720512,
+          5213.806193273
+        ]
+      },
+      "metric_intervals": {
+        "cell_to_gland": {
+          "volume mean": [
+            24.324675325,
+            24.545851528
+          ],
+          "volume SD": [
+            24.40237565,
+            24.453531599
+          ],
+          "marker mass mean": [
+            23.266666667,
+            27.0
+          ],
+          "marker mass SD": [
+            23.666666667,
+            30.714285714
+          ]
+        },
+        "gland_to_zone": {
+          "volume mean": [
+            5211.950720512,
+            5213.806193273
+          ],
+          "volume SD": [
+            5211.4743083,
+            5214.6458777
+          ],
+          "marker mass mean": [
+            5199.971509972,
+            5229.828080229
+          ],
+          "marker mass SD": [
+            5205.906976744,
+            5254.882629108
+          ]
+        }
+      },
+      "declared_count_means": [
+        24,
+        5213
+      ],
+      "total_interval": [
+        127249.732739421,
+        127438.966542751
+      ]
+    },
+    {
+      "label": "Nepenthes × ventrata | sessile",
+      "combined_intervals": {
+        "cell_to_gland": [
+          163.447880871,
+          163.657623948
+        ],
+        "gland_to_zone": [
+          19138.466470465,
+          19139.805007717
+        ]
+      },
+      "metric_intervals": {
+        "cell_to_gland": {
+          "volume mean": [
+            163.333333333,
+            163.657623948
+          ],
+          "volume SD": [
+            163.447880871,
+            163.846153846
+          ],
+          "marker mass mean": [
+            136.428571429,
+            191.4
+          ],
+          "marker mass SD": [
+            126.428571429,
+            177.4
+          ]
+        },
+        "gland_to_zone": {
+          "volume mean": [
+            19137.616861961,
+            19139.805007717
+          ],
+          "volume SD": [
+            19138.466470465,
+            19141.149134487
+          ],
+          "marker mass mean": [
+            19127.805642633,
+            19167.884816754
+          ],
+          "marker mass SD": [
+            19102.356257046,
+            19145.548022599
+          ]
+        }
+      },
+      "declared_count_means": [
+        164,
+        19139
+      ],
+      "total_interval": [
+        3128580.240549828,
+        3132016.922357343
+      ]
+    }
+  ],
+  "four_mapping_sensitivities": [
+    {
+      "swap_cell_counts": false,
+      "swap_gland_counts": false,
+      "metric_matches_of_48": 32,
+      "stages_of_12": 8,
+      "joint_rows_of_6": 4,
+      "joint_with_zone_rows": 3,
+      "zone_comparable_rows": 6,
+      "rows": [
+        {
+          "label": "Drosophyllum lusitanicum | sessile",
+          "metric_matches_by_stage": [
+            0,
+            0
+          ],
+          "common_stage_matches": [
+            false,
+            false
+          ],
+          "joint_exact_witness": null,
+          "joint_with_anatomical_zone_witness": null,
+          "anatomical_zone_comparable": true
+        },
+        {
+          "label": "Drosophyllum lusitanicum | stalked",
+          "metric_matches_by_stage": [
+            0,
+            0
+          ],
+          "common_stage_matches": [
+            false,
+            false
+          ],
+          "joint_exact_witness": null,
+          "joint_with_anatomical_zone_witness": null,
+          "anatomical_zone_comparable": true
+        },
+        {
+          "label": "Drosera capensis | stalked",
+          "metric_matches_by_stage": [
+            4,
+            4
+          ],
+          "common_stage_matches": [
+            true,
+            true
+          ],
+          "joint_exact_witness": [
+            "38955298694864090009/187053063206775592",
+            "1136633597420/5056986511"
+          ],
+          "joint_with_anatomical_zone_witness": [
+            "103384397/495860",
+            "23237983040/103384397"
+          ],
+          "anatomical_zone_comparable": true
+        },
+        {
+          "label": "Drosera roseana | stalked",
+          "metric_matches_by_stage": [
+            4,
+            4
+          ],
+          "common_stage_matches": [
+            true,
+            true
+          ],
+          "joint_exact_witness": [
+            "1200180428326162465/33789967102821486",
+            "26807349539/249645410"
+          ],
+          "joint_with_anatomical_zone_witness": [
+            "802309544899065/22571788311838",
+            "26807349539/249645410"
+          ],
+          "anatomical_zone_comparable": true
+        },
+        {
+          "label": "Dionaea muscipula | sessile",
+          "metric_matches_by_stage": [
+            4,
+            4
+          ],
+          "common_stage_matches": [
+            true,
+            true
+          ],
+          "joint_exact_witness": [
+            "320719980645688/13129072851975",
+            "108701475/20852"
+          ],
+          "joint_with_anatomical_zone_witness": null,
+          "anatomical_zone_comparable": true
+        },
+        {
+          "label": "Nepenthes × ventrata | sessile",
+          "metric_matches_by_stage": [
+            4,
+            4
+          ],
+          "common_stage_matches": [
+            true,
+            true
+          ],
+          "joint_exact_witness": [
+            "56933692000581/348067655006",
+            "1465205283/76556"
+          ],
+          "joint_with_anatomical_zone_witness": [
+            "239660012564/1465205283",
+            "1465205283/76556"
+          ],
+          "anatomical_zone_comparable": true
+        }
+      ]
+    },
+    {
+      "swap_cell_counts": true,
+      "swap_gland_counts": false,
+      "metric_matches_of_48": 40,
+      "stages_of_12": 10,
+      "joint_rows_of_6": 4,
+      "joint_with_zone_rows": 3,
+      "zone_comparable_rows": 4,
+      "rows": [
+        {
+          "label": "Drosophyllum lusitanicum | sessile",
+          "metric_matches_by_stage": [
+            4,
+            0
+          ],
+          "common_stage_matches": [
+            true,
+            false
+          ],
+          "joint_exact_witness": null,
+          "joint_with_anatomical_zone_witness": null,
+          "anatomical_zone_comparable": false
+        },
+        {
+          "label": "Drosophyllum lusitanicum | stalked",
+          "metric_matches_by_stage": [
+            4,
+            0
+          ],
+          "common_stage_matches": [
+            true,
+            false
+          ],
+          "joint_exact_witness": null,
+          "joint_with_anatomical_zone_witness": null,
+          "anatomical_zone_comparable": false
+        },
+        {
+          "label": "Drosera capensis | stalked",
+          "metric_matches_by_stage": [
+            4,
+            4
+          ],
+          "common_stage_matches": [
+            true,
+            true
+          ],
+          "joint_exact_witness": [
+            "38955298694864090009/187053063206775592",
+            "1136633597420/5056986511"
+          ],
+          "joint_with_anatomical_zone_witness": [
+            "103384397/495860",
+            "23237983040/103384397"
+          ],
+          "anatomical_zone_comparable": true
+        },
+        {
+          "label": "Drosera roseana | stalked",
+          "metric_matches_by_stage": [
+            4,
+            4
+          ],
+          "common_stage_matches": [
+            true,
+            true
+          ],
+          "joint_exact_witness": [
+            "1200180428326162465/33789967102821486",
+            "26807349539/249645410"
+          ],
+          "joint_with_anatomical_zone_witness": [
+            "802309544899065/22571788311838",
+            "26807349539/249645410"
+          ],
+          "anatomical_zone_comparable": true
+        },
+        {
+          "label": "Dionaea muscipula | sessile",
+          "metric_matches_by_stage": [
+            4,
+            4
+          ],
+          "common_stage_matches": [
+            true,
+            true
+          ],
+          "joint_exact_witness": [
+            "320719980645688/13129072851975",
+            "108701475/20852"
+          ],
+          "joint_with_anatomical_zone_witness": null,
+          "anatomical_zone_comparable": true
+        },
+        {
+          "label": "Nepenthes × ventrata | sessile",
+          "metric_matches_by_stage": [
+            4,
+            4
+          ],
+          "common_stage_matches": [
+            true,
+            true
+          ],
+          "joint_exact_witness": [
+            "56933692000581/348067655006",
+            "1465205283/76556"
+          ],
+          "joint_with_anatomical_zone_witness": [
+            "239660012564/1465205283",
+            "1465205283/76556"
+          ],
+          "anatomical_zone_comparable": true
+        }
+      ]
+    },
+    {
+      "swap_cell_counts": false,
+      "swap_gland_counts": true,
+      "metric_matches_of_48": 40,
+      "stages_of_12": 10,
+      "joint_rows_of_6": 4,
+      "joint_with_zone_rows": 3,
+      "zone_comparable_rows": 4,
+      "rows": [
+        {
+          "label": "Drosophyllum lusitanicum | sessile",
+          "metric_matches_by_stage": [
+            0,
+            4
+          ],
+          "common_stage_matches": [
+            false,
+            true
+          ],
+          "joint_exact_witness": null,
+          "joint_with_anatomical_zone_witness": null,
+          "anatomical_zone_comparable": false
+        },
+        {
+          "label": "Drosophyllum lusitanicum | stalked",
+          "metric_matches_by_stage": [
+            0,
+            4
+          ],
+          "common_stage_matches": [
+            false,
+            true
+          ],
+          "joint_exact_witness": null,
+          "joint_with_anatomical_zone_witness": null,
+          "anatomical_zone_comparable": false
+        },
+        {
+          "label": "Drosera capensis | stalked",
+          "metric_matches_by_stage": [
+            4,
+            4
+          ],
+          "common_stage_matches": [
+            true,
+            true
+          ],
+          "joint_exact_witness": [
+            "38955298694864090009/187053063206775592",
+            "1136633597420/5056986511"
+          ],
+          "joint_with_anatomical_zone_witness": [
+            "103384397/495860",
+            "23237983040/103384397"
+          ],
+          "anatomical_zone_comparable": true
+        },
+        {
+          "label": "Drosera roseana | stalked",
+          "metric_matches_by_stage": [
+            4,
+            4
+          ],
+          "common_stage_matches": [
+            true,
+            true
+          ],
+          "joint_exact_witness": [
+            "1200180428326162465/33789967102821486",
+            "26807349539/249645410"
+          ],
+          "joint_with_anatomical_zone_witness": [
+            "802309544899065/22571788311838",
+            "26807349539/249645410"
+          ],
+          "anatomical_zone_comparable": true
+        },
+        {
+          "label": "Dionaea muscipula | sessile",
+          "metric_matches_by_stage": [
+            4,
+            4
+          ],
+          "common_stage_matches": [
+            true,
+            true
+          ],
+          "joint_exact_witness": [
+            "320719980645688/13129072851975",
+            "108701475/20852"
+          ],
+          "joint_with_anatomical_zone_witness": null,
+          "anatomical_zone_comparable": true
+        },
+        {
+          "label": "Nepenthes × ventrata | sessile",
+          "metric_matches_by_stage": [
+            4,
+            4
+          ],
+          "common_stage_matches": [
+            true,
+            true
+          ],
+          "joint_exact_witness": [
+            "56933692000581/348067655006",
+            "1465205283/76556"
+          ],
+          "joint_with_anatomical_zone_witness": [
+            "239660012564/1465205283",
+            "1465205283/76556"
+          ],
+          "anatomical_zone_comparable": true
+        }
+      ]
+    },
+    {
+      "swap_cell_counts": true,
+      "swap_gland_counts": true,
+      "metric_matches_of_48": 48,
+      "stages_of_12": 12,
+      "joint_rows_of_6": 6,
+      "joint_with_zone_rows": 5,
+      "zone_comparable_rows": 6,
+      "rows": [
+        {
+          "label": "Drosophyllum lusitanicum | sessile",
+          "metric_matches_by_stage": [
+            4,
+            4
+          ],
+          "common_stage_matches": [
+            true,
+            true
+          ],
+          "joint_exact_witness": [
+            "43134662987805217123/248406758338128516",
+            "22215902499/1038878501"
+          ],
+          "joint_with_anatomical_zone_witness": [
+            "1285092705737/7405300833",
+            "22215902499/1038878501"
+          ],
+          "anatomical_zone_comparable": true
+        },
+        {
+          "label": "Drosophyllum lusitanicum | stalked",
+          "metric_matches_by_stage": [
+            4,
+            4
+          ],
+          "common_stage_matches": [
+            true,
+            true
+          ],
+          "joint_exact_witness": [
+            "7625793635478513742/165323067445864911",
+            "35847524185/874458887"
+          ],
+          "joint_with_anatomical_zone_witness": [
+            "7625793635478513742/165323067445864911",
+            "35847524185/874458887"
+          ],
+          "anatomical_zone_comparable": true
+        },
+        {
+          "label": "Drosera capensis | stalked",
+          "metric_matches_by_stage": [
+            4,
+            4
+          ],
+          "common_stage_matches": [
+            true,
+            true
+          ],
+          "joint_exact_witness": [
+            "38955298694864090009/187053063206775592",
+            "1136633597420/5056986511"
+          ],
+          "joint_with_anatomical_zone_witness": [
+            "103384397/495860",
+            "23237983040/103384397"
+          ],
+          "anatomical_zone_comparable": true
+        },
+        {
+          "label": "Drosera roseana | stalked",
+          "metric_matches_by_stage": [
+            4,
+            4
+          ],
+          "common_stage_matches": [
+            true,
+            true
+          ],
+          "joint_exact_witness": [
+            "1200180428326162465/33789967102821486",
+            "26807349539/249645410"
+          ],
+          "joint_with_anatomical_zone_witness": [
+            "802309544899065/22571788311838",
+            "26807349539/249645410"
+          ],
+          "anatomical_zone_comparable": true
+        },
+        {
+          "label": "Dionaea muscipula | sessile",
+          "metric_matches_by_stage": [
+            4,
+            4
+          ],
+          "common_stage_matches": [
+            true,
+            true
+          ],
+          "joint_exact_witness": [
+            "320719980645688/13129072851975",
+            "108701475/20852"
+          ],
+          "joint_with_anatomical_zone_witness": null,
+          "anatomical_zone_comparable": true
+        },
+        {
+          "label": "Nepenthes × ventrata | sessile",
+          "metric_matches_by_stage": [
+            4,
+            4
+          ],
+          "common_stage_matches": [
+            true,
+            true
+          ],
+          "joint_exact_witness": [
+            "56933692000581/348067655006",
+            "1465205283/76556"
+          ],
+          "joint_with_anatomical_zone_witness": [
+            "239660012564/1465205283",
+            "1465205283/76556"
+          ],
+          "anatomical_zone_comparable": true
+        }
+      ]
+    }
+  ],
+  "anatomical_area_ratio_check": [
+    {
+      "label": "Drosophyllum lusitanicum | sessile",
+      "area_ratio_interval": [
+        46.088518843,
+        46.171202809
+      ],
+      "matches_declared_cell_count": true
+    },
+    {
+      "label": "Drosophyllum lusitanicum | stalked",
+      "area_ratio_interval": [
+        173.296975252,
+        173.61707989
+      ],
+      "matches_declared_cell_count": true
+    },
+    {
+      "label": "Drosera capensis | stalked",
+      "area_ratio_interval": [
+        208.391498881,
+        209.33258427
+      ],
+      "matches_declared_cell_count": true
+    },
+    {
+      "label": "Drosera roseana | stalked",
+      "area_ratio_interval": [
+        35.464471404,
+        35.591304348
+      ],
+      "matches_declared_cell_count": true
+    }
+  ],
+  "not_specimen_level": true,
+  "raw_data_not_available": true
+}
